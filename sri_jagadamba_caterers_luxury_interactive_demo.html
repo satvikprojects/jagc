@@ -1,0 +1,3340 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sri Jagadamba Caterers · Dilsukhnagar, Hyderabad</title>
+  <meta name="description" content="Pure-vegetarian luxury wedding & event catering in Dilsukhnagar, Hyderabad. Classic, Luxe & Maharaja packages, guided 3-step menu selection, occasion presets, and order tracking." />
+
+  <!-- Editorial Serif + Crisp Modern Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <style>
+    /* =========================================================================
+       STRICT TONAL-BLEND HERITAGE PALETTE (IVORY SILK · BURGUNDY · BRASS)
+       ========================================================================= */
+    :root {
+      --ivory: #FAF6F0;
+      --burgundy: #4A1219;
+      --brass: #B8862D;
+
+      --bg-canvas: var(--ivory);
+      --bg-card: #FFFFFF;
+      --bg-warm: color-mix(in srgb, var(--ivory) 88%, var(--brass) 12%);
+      --bg-studio: color-mix(in srgb, var(--ivory) 82%, var(--brass) 18%);
+      --bg-blush: color-mix(in srgb, var(--ivory) 92%, var(--burgundy) 8%);
+      --bg-brass-soft: color-mix(in srgb, var(--ivory) 80%, var(--brass) 20%);
+      --bg-velvet: var(--burgundy);
+      --bg-velvet-deep: color-mix(in srgb, var(--burgundy) 82%, #140305 18%);
+
+      --ink-primary: color-mix(in srgb, var(--burgundy) 68%, #1A0E0C 32%);
+      --ink-body: color-mix(in srgb, var(--burgundy) 45%, #3B2F2B 55%);
+      --ink-muted: color-mix(in srgb, var(--burgundy) 30%, #6A5D56 70%);
+      --ink-light: var(--ivory);
+      --ink-light-soft: color-mix(in srgb, var(--ivory) 78%, var(--brass) 22%);
+
+      --brass-glow: color-mix(in srgb, var(--brass) 65%, var(--ivory) 35%);
+      --brass-text: color-mix(in srgb, var(--brass) 72%, var(--burgundy) 28%);
+      --cta-bg: var(--burgundy);
+      --cta-hover: color-mix(in srgb, var(--burgundy) 80%, #140305 20%);
+
+      --border-soft: color-mix(in srgb, var(--burgundy) 12%, var(--ivory) 88%);
+      --border-mid: color-mix(in srgb, var(--burgundy) 24%, var(--ivory) 76%);
+      --border-brass: color-mix(in srgb, var(--brass) 45%, var(--ivory) 55%);
+      --border-dark: color-mix(in srgb, var(--brass) 28%, var(--bg-velvet-deep) 72%);
+
+      --shadow-card: 0 12px 30px -16px color-mix(in srgb, var(--burgundy) 22%, transparent);
+      --shadow-float: 0 24px 50px -20px color-mix(in srgb, var(--burgundy) 36%, transparent);
+    }
+
+    body {
+      font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      background-color: var(--bg-canvas);
+      color: var(--ink-primary);
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .font-serif-ed {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+    }
+
+    .tabular-nums {
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* =========================================================================
+       REALISTIC CENTER-SPLIT VELVET BANQUET CURTAIN (1.1s HOLD — ZERO GRIDS)
+       ========================================================================= */
+    #silk-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      cursor: pointer;
+    }
+
+    #silk-curtain.is-gone {
+      pointer-events: none;
+      visibility: hidden;
+    }
+
+    /* Antique Brass Curtain Rod & Subtle Finial Rings at Top */
+    .curtain-rod {
+      position: absolute;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 12px;
+      z-index: 7;
+      background: linear-gradient(
+        180deg,
+        color-mix(in srgb, var(--brass) 80%, var(--ivory) 20%) 0%,
+        var(--brass) 52%,
+        color-mix(in srgb, var(--burgundy) 72%, var(--brass) 28%) 100%
+      );
+      box-shadow: 0 6px 20px color-mix(in srgb, var(--burgundy) 60%, transparent);
+      transition: opacity 0.45s ease 0.72s;
+    }
+
+    #silk-curtain.is-lifting .curtain-rod {
+      opacity: 0;
+    }
+
+    /* Twin Pleated Velvet Silk Drapes — Pure Horizontal Center Split */
+    .curtain-half {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 51%;
+      background:
+        radial-gradient(ellipse at 50% 34%, color-mix(in srgb, var(--brass) 14%, transparent) 0%, transparent 62%),
+        repeating-linear-gradient(
+          90deg,
+          color-mix(in srgb, var(--burgundy) 96%, #140305 4%) 0px,
+          color-mix(in srgb, var(--burgundy) 80%, var(--brass) 20%) 24px,
+          color-mix(in srgb, var(--burgundy) 99%, #100204 1%) 52px,
+          color-mix(in srgb, var(--burgundy) 86%, var(--ivory) 6%) 76px,
+          color-mix(in srgb, var(--burgundy) 96%, #140305 4%) 104px
+        );
+      box-shadow:
+        inset 0 28px 46px color-mix(in srgb, #140305 55%, transparent),
+        inset 0 -70px 100px color-mix(in srgb, #100204 65%, transparent);
+      transition:
+        transform 1.15s cubic-bezier(0.74, 0.01, 0.24, 1),
+        border-radius 1.15s cubic-bezier(0.74, 0.01, 0.24, 1),
+        box-shadow 1.15s ease,
+        opacity 0.45s ease 0.78s;
+      will-change: transform, opacity;
+    }
+
+    .curtain-left {
+      left: 0;
+      transform-origin: left center;
+      border-right: 2px solid color-mix(in srgb, var(--brass-glow) 75%, transparent);
+      box-shadow:
+        inset -22px 0 34px color-mix(in srgb, #140305 48%, transparent),
+        inset 0 -70px 100px color-mix(in srgb, #100204 65%, transparent);
+    }
+
+    .curtain-right {
+      right: 0;
+      transform-origin: right center;
+      border-left: 2px solid color-mix(in srgb, var(--brass-glow) 75%, transparent);
+      box-shadow:
+        inset 22px 0 34px color-mix(in srgb, #140305 48%, transparent),
+        inset 0 -70px 100px color-mix(in srgb, #100204 65%, transparent);
+    }
+
+    /* Woven Antique Brass Zari Trim Along Center Seam */
+    .curtain-left::after,
+    .curtain-right::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      width: 7px;
+      background: linear-gradient(
+        180deg,
+        var(--brass-glow),
+        color-mix(in srgb, var(--brass) 70%, var(--burgundy) 30%),
+        var(--brass-glow)
+      );
+      opacity: 0.78;
+    }
+    .curtain-left::after { right: 10px; }
+    .curtain-right::after { left: 10px; }
+
+    /* Realistic Center-Split Gather Outward (Horizontal Pull, No Upward Lift) */
+    #silk-curtain.is-lifting .curtain-left {
+      transform: translateX(-102%) scaleX(0.46);
+      border-bottom-right-radius: 34% 46%;
+      border-top-right-radius: 8% 22%;
+      opacity: 0.1;
+    }
+
+    #silk-curtain.is-lifting .curtain-right {
+      transform: translateX(102%) scaleX(0.46);
+      border-bottom-left-radius: 34% 46%;
+      border-top-left-radius: 8% 22%;
+      opacity: 0.1;
+    }
+
+    .silk-crest {
+      position: relative;
+      z-index: 6;
+      text-align: center;
+      padding: 2.25rem 3rem;
+      border-radius: 999px;
+      background: radial-gradient(circle, color-mix(in srgb, var(--bg-velvet-deep) 88%, transparent) 0%, transparent 72%);
+      transition: opacity 0.34s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    #silk-curtain.is-lifting .silk-crest {
+      opacity: 0;
+      transform: scale(0.94);
+    }
+
+    /* =========================================================================
+       CONTEXTUAL IMAGE SHAPES (ARCHES, PILLS, OVALS, BEVELLED FRAMES)
+       ========================================================================= */
+    .shape-arch {
+      border-radius: 220px 220px 18px 18px;
+      overflow: hidden;
+    }
+
+    .shape-dome {
+      border-radius: 48% 48% 16px 16px / 32% 32% 16px 16px;
+      overflow: hidden;
+    }
+
+    .shape-pill {
+      border-radius: 999px;
+      overflow: hidden;
+    }
+
+    .shape-soft-leaf {
+      border-radius: 84px 18px 84px 18px;
+      overflow: hidden;
+    }
+
+    .shape-circle {
+      border-radius: 50%;
+      overflow: hidden;
+    }
+
+    .photo-zoom img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .photo-zoom:hover img {
+      transform: scale(1.05);
+    }
+
+    /* =========================================================================
+       FULL-BLEED HERO ATMOSPHERE (BRIGHTER VISIBLE CATERING BACKGROUND)
+       ========================================================================= */
+    .hero-canvas {
+      position: relative;
+      min-height: calc(100vh - 80px);
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      background-color: var(--bg-velvet-deep);
+    }
+
+    .hero-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center;
+      opacity: 0.72;
+      filter: brightness(0.95) saturate(1.08);
+      transform: scale(1.03);
+      transition: transform 1.25s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    body:not(.curtain-open) .hero-photo {
+      transform: scale(1.08);
+    }
+
+    .hero-vignette {
+      position: absolute;
+      inset: 0;
+      background:
+        linear-gradient(102deg, color-mix(in srgb, var(--bg-velvet-deep) 78%, transparent) 0%, color-mix(in srgb, var(--bg-velvet-deep) 44%, transparent) 52%, color-mix(in srgb, var(--bg-velvet-deep) 56%, transparent) 100%);
+    }
+
+    .hero-headline {
+      text-shadow: 0 8px 30px color-mix(in srgb, #140305 68%, transparent);
+    }
+
+    .hero-showcase-frame {
+      border-radius: 240px 240px 24px 24px;
+      border: 1.5px solid color-mix(in srgb, var(--brass-glow) 68%, transparent);
+      background-color: color-mix(in srgb, var(--bg-velvet) 54%, transparent);
+      box-shadow: 0 32px 70px -24px color-mix(in srgb, #140305 70%, transparent);
+    }
+
+    /* =========================================================================
+       BUTTONS & NAVIGATION
+       ========================================================================= */
+    .btn-primary {
+      background-color: var(--cta-bg);
+      color: var(--ink-light);
+      border: 1px solid color-mix(in srgb, var(--brass) 35%, var(--cta-bg) 65%);
+      border-radius: 999px;
+      min-height: 46px;
+      transition: background-color 0.2s ease, transform 0.18s ease, box-shadow 0.2s ease;
+    }
+
+    .btn-primary:hover {
+      background-color: var(--cta-hover);
+      box-shadow: 0 12px 26px -12px color-mix(in srgb, var(--burgundy) 55%, transparent);
+    }
+
+    .btn-brass {
+      background-color: var(--brass-glow);
+      color: var(--bg-velvet-deep);
+      border: 1px solid var(--brass-glow);
+      border-radius: 999px;
+      min-height: 46px;
+      transition: background-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .btn-brass:hover {
+      background-color: var(--ivory);
+    }
+
+    .btn-ghost-dark {
+      background-color: transparent;
+      color: var(--ink-primary);
+      border: 1px solid var(--border-mid);
+      border-radius: 999px;
+      min-height: 46px;
+      transition: background-color 0.2s ease, border-color 0.2s ease;
+    }
+
+    .btn-ghost-dark:hover {
+      background-color: var(--bg-warm);
+      border-color: var(--burgundy);
+    }
+
+    .btn-hero-pill {
+      background-color: color-mix(in srgb, var(--bg-velvet-deep) 58%, transparent);
+      color: var(--ink-light);
+      border: 1px solid color-mix(in srgb, var(--brass-glow) 55%, transparent);
+      backdrop-filter: blur(8px);
+      border-radius: 999px;
+      min-height: 48px;
+      transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.18s ease;
+    }
+
+    .btn-hero-pill:hover {
+      background-color: var(--brass-glow);
+      color: var(--bg-velvet-deep);
+      border-color: var(--brass-glow);
+      transform: translateY(-2px);
+    }
+
+    .nav-link {
+      position: relative;
+      color: var(--ink-body);
+      min-height: 44px;
+      display: inline-flex;
+      align-items: center;
+      transition: color 0.2s ease;
+    }
+
+    .nav-link:hover,
+    .nav-link.active {
+      color: var(--ink-primary);
+    }
+
+    .nav-link.active::after {
+      content: '';
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 6px;
+      height: 1.5px;
+      background-color: var(--brass);
+    }
+
+    /* Page View Switching */
+    .view-section {
+      display: none;
+      animation: viewIn 0.35s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    .view-section.active {
+      display: block;
+    }
+
+    @keyframes viewIn {
+      from { opacity: 0; transform: translateY(8px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    /* Smooth Accordion */
+    .acc-body {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease;
+    }
+
+    .acc-item.is-open .acc-body {
+      grid-template-rows: 1fr;
+    }
+
+    .acc-inner {
+      overflow: hidden;
+    }
+
+    .acc-chevron {
+      transition: transform 0.25s ease;
+    }
+
+    .acc-item.is-open .acc-chevron {
+      transform: rotate(180deg);
+    }
+
+    /* Interactive Animated Craft & Hygiene Showcase */
+    .quality-pillar {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-card);
+      border-radius: 22px;
+      transition: border-color 0.25s ease, background-color 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .quality-pillar:hover {
+      border-color: var(--border-brass);
+    }
+
+    .quality-pillar.is-active {
+      background-color: var(--bg-velvet-deep);
+      border-color: var(--brass);
+      color: var(--ink-light);
+      box-shadow: var(--shadow-float);
+      transform: translateX(4px);
+    }
+
+    .quality-progress-track {
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      right: 0;
+      height: 3px;
+      background-color: color-mix(in srgb, var(--brass) 18%, transparent);
+    }
+
+    .quality-progress-bar {
+      height: 100%;
+      width: 0%;
+      background-color: var(--brass-glow);
+    }
+
+    .quality-pillar.is-active .quality-progress-bar {
+      animation: qualitySweep 6s linear forwards;
+    }
+
+    @keyframes qualitySweep {
+      from { width: 0%; }
+      to { width: 100%; }
+    }
+
+    @keyframes stageFade {
+      from { opacity: 0; transform: scale(1.035); }
+      to { opacity: 1; transform: scale(1); }
+    }
+
+    .stage-animate {
+      animation: stageFade 0.55s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+    }
+
+    /* Simple Tactile Dish Card for Non-Tech-Savvy Clarity */
+    .dish-pill {
+      border: 1px solid var(--border-soft);
+      background-color: var(--bg-card);
+      border-radius: 14px;
+      min-height: 50px;
+      transition: all 0.18s ease;
+    }
+
+    .dish-pill:hover {
+      border-color: var(--border-brass);
+      background-color: var(--bg-warm);
+    }
+
+    .dish-pill.is-inc {
+      background-color: var(--bg-blush);
+      border-color: var(--burgundy);
+    }
+
+    .dish-pill.is-ext {
+      background-color: var(--bg-brass-soft);
+      border-color: var(--brass);
+    }
+
+    .no-scrollbar::-webkit-scrollbar { display: none; }
+    .no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+
+    @media print {
+      header, footer, #mobile-sticky, #silk-curtain, .no-print { display: none !important; }
+      #view-preorder { display: block !important; }
+    }
+  </style>
+</head>
+<body class="pb-20 lg:pb-0">
+
+  <!-- =========================================================================
+       REALISTIC CENTER-SPLIT VELVET BANQUET CURTAIN (1.1s HOLD)
+       ========================================================================= -->
+  <div id="silk-curtain" role="dialog" aria-label="Welcome to Sri Jagadamba Caterers" onclick="liftCurtain()">
+    <div class="curtain-rod"></div>
+    <div class="curtain-half curtain-left"></div>
+    <div class="curtain-half curtain-right"></div>
+    <div class="silk-crest px-6">
+      <div class="w-[74px] h-[74px] mx-auto mb-4 rounded-full flex items-center justify-center border-2 font-serif-ed text-2xl font-semibold tracking-widest" style="border-color: var(--brass-glow); color: var(--brass-glow); background-color: color-mix(in srgb, var(--bg-velvet-deep) 90%, transparent);">
+        SJ
+      </div>
+      <div class="font-serif-ed text-3xl sm:text-5xl tracking-wide" style="color: var(--ink-light);">
+        Sri Jagadamba Caterers
+      </div>
+      <div class="text-[11px] uppercase tracking-[0.34em] mt-2.5" style="color: var(--brass-glow);">
+        Dilsukhnagar · Hyderabad
+      </div>
+      <div class="text-[10px] uppercase tracking-[0.26em] mt-5 opacity-70" style="color: var(--ink-light-soft);">
+        Tap to enter
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Root -->
+  <div id="toast-root" aria-live="polite" class="fixed top-24 right-5 z-[90] flex flex-col gap-2 max-w-xs pointer-events-none"></div>
+
+  <!-- =========================================================================
+       CLEAN 5-PAGE HEADER
+       ========================================================================= -->
+  <header class="sticky top-0 z-40 border-b backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg-canvas) 93%, transparent); border-color: var(--border-soft);">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 h-20 flex items-center justify-between gap-4">
+      <!-- Brand -->
+      <button type="button" onclick="navigate('home')" class="flex items-center gap-3 text-left min-h-[44px]">
+        <span class="w-10 h-10 rounded-full flex items-center justify-center font-serif-ed text-base font-semibold tracking-wider border" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--brass-glow);">
+          SJ
+        </span>
+        <div>
+          <div class="font-serif-ed text-2xl font-semibold leading-none" style="color: var(--ink-primary);">Sri Jagadamba</div>
+          <div class="text-[10px] uppercase tracking-[0.24em] mt-1 font-medium" style="color: var(--brass-text);">Pure-Veg Caterers</div>
+        </div>
+      </button>
+
+      <!-- 5 Purposeful Pages (Live Counters merged cleanly into Menus) -->
+      <nav aria-label="Primary Navigation" class="hidden lg:flex items-center gap-9 text-[13px] font-medium">
+        <button type="button" class="nav-link active" data-view="home" onclick="navigate('home')">Home</button>
+        <button type="button" class="nav-link" data-view="menus" onclick="navigate('menus')">Menus</button>
+        <button type="button" class="nav-link" data-view="occasions" onclick="navigate('occasions')">Occasions</button>
+        <button type="button" class="nav-link" data-view="preorder" onclick="navigate('preorder')">Pre-Order</button>
+        <button type="button" class="nav-link" data-view="contact" onclick="navigate('contact')">Contact</button>
+      </nav>
+
+      <!-- Live Order Pill + Mobile Drawer Trigger -->
+      <div class="flex items-center gap-2.5">
+        <button type="button" onclick="navigate('preorder')" class="btn-primary px-5 py-2 text-xs font-semibold tracking-wider uppercase flex items-center gap-2.5">
+          <span class="hidden sm:inline">Pre-Order</span>
+          <span id="nav-plate-pill" class="tabular-nums px-2 py-0.5 rounded-full text-[11px] font-bold" style="background-color: var(--brass-glow); color: var(--bg-velvet-deep);">₹749</span>
+        </button>
+
+        <button type="button" onclick="toggleMobileDrawer(true)" class="lg:hidden w-11 h-11 rounded-full border flex items-center justify-center" style="border-color: var(--border-mid); color: var(--ink-primary);" aria-label="Menu">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobile-drawer" class="fixed inset-0 z-50 hidden" role="dialog" aria-modal="true" aria-label="Navigation Drawer">
+    <div class="absolute inset-0" style="background-color: color-mix(in srgb, var(--bg-velvet-deep) 62%, transparent);" onclick="toggleMobileDrawer(false)"></div>
+    <div class="absolute right-0 top-0 bottom-0 w-80 max-w-[85vw] p-8 flex flex-col justify-between" style="background-color: var(--bg-canvas); border-left: 1px solid var(--border-brass);">
+      <div>
+        <div class="flex items-center justify-between pb-5 border-b" style="border-color: var(--border-soft);">
+          <span class="font-serif-ed text-2xl font-semibold">Sri Jagadamba</span>
+          <button type="button" onclick="toggleMobileDrawer(false)" class="w-11 h-11 rounded-full border flex items-center justify-center" style="border-color: var(--border-soft);" aria-label="Close">✕</button>
+        </div>
+        <div class="flex flex-col mt-6">
+          <button type="button" onclick="navigate('home'); toggleMobileDrawer(false);" class="text-left py-4 font-serif-ed text-2xl border-b" style="border-color: var(--border-soft);">Home</button>
+          <button type="button" onclick="navigate('menus'); toggleMobileDrawer(false);" class="text-left py-4 font-serif-ed text-2xl border-b" style="border-color: var(--border-soft);">Menus &amp; Live Counters</button>
+          <button type="button" onclick="navigate('occasions'); toggleMobileDrawer(false);" class="text-left py-4 font-serif-ed text-2xl border-b" style="border-color: var(--border-soft);">Occasions</button>
+          <button type="button" onclick="navigate('preorder'); toggleMobileDrawer(false);" class="text-left py-4 font-serif-ed text-2xl border-b" style="border-color: var(--border-soft);">Pre-Order &amp; Track</button>
+          <button type="button" onclick="navigate('contact'); toggleMobileDrawer(false);" class="text-left py-4 font-serif-ed text-2xl">Contact &amp; FAQ</button>
+        </div>
+      </div>
+      <div class="space-y-3 pt-6 border-t" style="border-color: var(--border-soft);">
+        <a href="tel:+919014190641" class="btn-ghost-dark w-full flex items-center justify-center text-xs uppercase tracking-widest font-semibold">Call 090141 90641</a>
+        <button type="button" onclick="navigate('preorder'); toggleMobileDrawer(false);" class="btn-primary w-full text-xs uppercase tracking-widest font-semibold">Go to Pre-Order</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================================
+       5-PAGE SPA CONTAINER
+       ========================================================================= -->
+  <main>
+
+    <!-- =======================================================================
+         PAGE 1: HOME
+         ======================================================================= -->
+    <section id="view-home" class="view-section active">
+
+      <!-- HERO: TRANSLUCENT CATERING BACKGROUND + LEFT SLOGAN & 2 BUTTONS + RIGHT ARCHED SHOWCASE -->
+      <div class="hero-canvas">
+        <img
+          src="https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1800&q=85"
+          alt="Warm brass catering chafing vessels and festive banquet service"
+          class="hero-photo"
+          onerror="fallbackPhoto(this, 'Sri Jagadamba Royal Catering')"
+        />
+        <div class="hero-vignette"></div>
+
+        <div class="relative z-10 max-w-7xl mx-auto w-full px-5 sm:px-8 lg:px-12 py-16 lg:py-20 grid lg:grid-cols-12 gap-12 lg:gap-10 items-center">
+          <!-- Left: Clean Catchy Slogan + Strictly Two Buttons -->
+          <div class="lg:col-span-7 text-left space-y-8">
+            <div class="inline-flex items-center gap-2.5 px-4 py-1.5 rounded-full border text-[11px] uppercase tracking-[0.24em] font-semibold" style="border-color: color-mix(in srgb, var(--brass-glow) 45%, transparent); color: var(--brass-glow); background-color: color-mix(in srgb, var(--bg-velvet-deep) 65%, transparent);">
+              <span>✦</span>
+              <span>Pure Vegetarian · Dilsukhnagar, Hyderabad</span>
+            </div>
+
+            <h1 class="hero-headline font-serif-ed text-5xl sm:text-7xl lg:text-[82px] font-medium leading-[1.02] tracking-tight" style="color: var(--ink-light);">
+              Feasts Worth Remembering.
+            </h1>
+
+            <div class="flex flex-wrap items-center gap-4 pt-2">
+              <button type="button" onclick="openPackagesMode()" class="btn-brass px-8 py-3.5 text-xs sm:text-sm font-bold tracking-[0.16em] uppercase">
+                Explore Packages
+              </button>
+              <button type="button" onclick="navigate('occasions')" class="btn-hero-pill px-8 py-3.5 text-xs sm:text-sm font-semibold tracking-[0.16em] uppercase">
+                Occasions
+              </button>
+            </div>
+          </div>
+
+          <!-- Right: Arched Brass-Framed Feast Showcase -->
+          <div class="lg:col-span-5 flex justify-center lg:justify-end">
+            <div class="relative w-full max-w-sm sm:max-w-md">
+              <div class="hero-showcase-frame p-3">
+                <div class="shape-arch photo-zoom aspect-[4/5] w-full">
+                  <img
+                    src="https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=1000&q=85"
+                    alt="Traditional royal Indian vegetarian thali spread served in brass"
+                    onerror="fallbackPhoto(this, 'Royal Vegetarian Feast')"
+                  />
+                </div>
+              </div>
+
+              <!-- Crisp Floating Hospitality Highlights -->
+              <div class="absolute -bottom-4 -left-3 sm:-left-6 px-5 py-3.5 rounded-2xl border backdrop-blur-md" style="background-color: color-mix(in srgb, var(--bg-canvas) 95%, transparent); border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+                <div class="text-[10px] uppercase tracking-[0.2em] font-semibold" style="color: var(--brass-text);">Pure Veg &amp; Satvik</div>
+                <div class="font-serif-ed text-xl font-semibold tabular-nums mt-0.5" style="color: var(--ink-primary);">25 to 10,000 Guests</div>
+              </div>
+
+              <div class="hidden sm:block absolute top-8 -right-4 px-4 py-2.5 rounded-2xl border backdrop-blur-md tabular-nums" style="background-color: color-mix(in srgb, var(--bg-velvet-deep) 88%, transparent); border-color: var(--brass-glow); color: var(--ink-light);">
+                <div class="text-xs font-bold" style="color: var(--brass-glow);">4.9 ★ Google</div>
+                <div class="text-[10px] opacity-85">239+ Happy Families</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ANIMATED INCREASING METRICS STRIP -->
+      <div id="metrics-band" class="border-b py-14 sm:py-16" style="background-color: var(--bg-warm); border-color: var(--border-soft);">
+        <div class="max-w-6xl mx-auto px-6 sm:px-8 grid grid-cols-2 lg:grid-cols-4 gap-8 text-center tabular-nums">
+          <div>
+            <div class="font-serif-ed text-4xl sm:text-5xl font-semibold" style="color: var(--ink-primary);">
+              <span class="metric-num" data-target="4.9" data-decimals="1">0.0</span> ★
+            </div>
+            <div class="text-xs uppercase tracking-[0.2em] mt-2" style="color: var(--brass-text);">Google Rating</div>
+          </div>
+          <div>
+            <div class="font-serif-ed text-4xl sm:text-5xl font-semibold" style="color: var(--ink-primary);">
+              <span class="metric-num" data-target="239" data-decimals="0">0</span>+
+            </div>
+            <div class="text-xs uppercase tracking-[0.2em] mt-2" style="color: var(--brass-text);">Verified Reviews</div>
+          </div>
+          <div>
+            <div class="font-serif-ed text-4xl sm:text-5xl font-semibold" style="color: var(--ink-primary);">
+              <span class="metric-num" data-target="10000" data-decimals="0">0</span>
+            </div>
+            <div class="text-xs uppercase tracking-[0.2em] mt-2" style="color: var(--brass-text);">Max Guest Scale</div>
+          </div>
+          <div>
+            <div class="font-serif-ed text-4xl sm:text-5xl font-semibold" style="color: var(--ink-primary);">
+              <span class="metric-num" data-target="35" data-decimals="0">0</span>+
+            </div>
+            <div class="text-xs uppercase tracking-[0.2em] mt-2" style="color: var(--brass-text);">Years Culinary Legacy</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 1: MINIMAL EDITORIAL ABOUT US (VENUE & HOSPITALITY VISUAL) -->
+      <div class="py-24 lg:py-32" style="background-color: var(--bg-canvas);">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 grid lg:grid-cols-12 gap-12 lg:gap-16 items-center">
+          <!-- Left: Grand Banquet Hospitality Photograph -->
+          <div class="lg:col-span-5 flex justify-center">
+            <div class="relative w-full max-w-md">
+              <div class="shape-soft-leaf photo-zoom aspect-[4/4.6] border" style="border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+                <img
+                  src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1000&q=85"
+                  alt="Warm grand banquet hall styled for traditional family hospitality"
+                  loading="lazy"
+                  onerror="fallbackPhoto(this, 'Sri Jagadamba Hospitality')"
+                />
+              </div>
+              <div class="absolute -bottom-4 -right-2 sm:-right-4 px-5 py-3.5 rounded-2xl border" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light); box-shadow: var(--shadow-float);">
+                <div class="text-[10px] uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-glow);">Dilsukhnagar Roots</div>
+                <div class="font-serif-ed text-xl mt-0.5">One Owner · 3 Hubs</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Crisp, Minimal Editorial Narrative -->
+          <div class="lg:col-span-7 space-y-7">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold" style="color: var(--brass-text);">About Us</p>
+            <h2 class="font-serif-ed text-4xl sm:text-6xl font-medium leading-[1.06]" style="color: var(--ink-primary);">
+              One Family Standard.<br/>Served Across Hyderabad.
+            </h2>
+            <p class="text-base sm:text-lg leading-relaxed max-w-xl" style="color: var(--ink-body);">
+              Guided by one owner from our flagship kitchen on Sai Baba Temple Road, we cook fresh and dispatch from the branch closest to your venue — from 25-guest home poojas to 10,000-guest weddings.
+            </p>
+
+            <div class="flex flex-wrap gap-x-8 gap-y-3 pt-2 border-t text-xs sm:text-sm font-medium" style="border-color: var(--border-soft); color: var(--ink-primary);">
+              <span>✦ 100% Pure Veg &amp; Satvik</span>
+              <span>✦ Heirloom Sweets &amp; Paan</span>
+              <span>✦ Nearest-Branch Dispatch</span>
+            </div>
+
+            <div class="pt-1">
+              <button type="button" onclick="navigate('contact')" class="btn-primary px-8 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold">
+                Explore Our Branches →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SHAPED OCCASIONS SHOWCASE -->
+      <div class="py-24 lg:py-28 border-y" style="background-color: var(--bg-warm); border-color: var(--border-soft);">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-14">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.28em] font-semibold mb-3" style="color: var(--brass-text);">Celebrations</p>
+              <h2 class="font-serif-ed text-4xl sm:text-5xl font-medium" style="color: var(--ink-primary);">Tailored Menus for Every Occasion.</h2>
+            </div>
+            <button type="button" onclick="navigate('occasions')" class="btn-ghost-dark px-7 py-2.5 text-xs uppercase tracking-[0.18em] font-semibold self-start md:self-auto">
+              All Occasions →
+            </button>
+          </div>
+
+          <div id="home-shaped-occasions" class="grid sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+      </div>
+
+      <!-- 3-TIER PACKAGE OVERVIEW (INCLUDING WHAT COMES ALONG WITH FOOD) -->
+      <div class="py-24 lg:py-28" style="background-color: var(--bg-velvet-deep); color: var(--ink-light);">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+          <div class="text-center max-w-2xl mx-auto mb-16">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold mb-3" style="color: var(--brass-glow);">Pure Vegetarian Packages</p>
+            <h2 class="font-serif-ed text-4xl sm:text-5xl font-medium">Complete Hospitality, Plate by Plate.</h2>
+            <p class="text-sm mt-3" style="color: var(--ink-light-soft);">Every package includes steamed rice, sambar, rasam, curd, pickles, podis, papad, plus complete buffet or leaf service.</p>
+          </div>
+
+          <div class="grid lg:grid-cols-3 gap-8">
+            <!-- Classic -->
+            <div class="p-8 sm:p-9 rounded-3xl border flex flex-col justify-between" style="background-color: color-mix(in srgb, var(--bg-velvet) 78%, var(--ivory) 5%); border-color: var(--border-dark);">
+              <div>
+                <div class="text-[11px] uppercase tracking-[0.22em]" style="color: var(--brass-glow);">Min 100 Guests</div>
+                <h3 class="font-serif-ed text-3xl mt-2">Classic Feast</h3>
+                <div class="flex items-baseline gap-2.5 mt-4 pb-5 border-b tabular-nums" style="border-color: var(--border-dark);">
+                  <span class="font-serif-ed text-5xl" style="color: var(--brass-glow);">₹749</span>
+                  <span class="text-sm line-through opacity-60">₹799</span>
+                  <span class="text-xs opacity-75">/ plate</span>
+                </div>
+                <p class="text-sm mt-5 leading-relaxed" style="color: var(--ink-light-soft);">
+                  19-course celebration spread with welcome drink, salads, passed starters, paneer &amp; veg mains, flavoured rices, breads, sweet &amp; ice cream.
+                </p>
+                <ul class="mt-5 pt-4 border-t space-y-2 text-xs" style="border-color: var(--border-dark); color: var(--ink-light-soft);">
+                  <li>🍽️ Chafing dishes, crockery &amp; fresh banana leaves</li>
+                  <li>👔 Uniformed serving staff &amp; 1-hr passed snack service</li>
+                  <li>💧 Mineral water in glasses &amp; venue table clearance</li>
+                </ul>
+              </div>
+              <button type="button" onclick="pickTierAndOpenMenu('classic')" class="btn-hero-pill w-full mt-8 text-xs uppercase tracking-[0.18em] font-semibold">
+                Customize Classic →
+              </button>
+            </div>
+
+            <!-- Luxe -->
+            <div class="p-8 sm:p-9 rounded-3xl border-2 flex flex-col justify-between" style="background-color: var(--bg-canvas); color: var(--ink-primary); border-color: var(--brass); box-shadow: var(--shadow-float);">
+              <div>
+                <div class="text-[11px] uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-text);">Most Chosen · Min 100 Guests</div>
+                <h3 class="font-serif-ed text-3xl font-semibold mt-2">Luxe Celebration</h3>
+                <div class="flex items-baseline gap-2 mt-4 pb-5 border-b tabular-nums" style="border-color: var(--border-soft);">
+                  <span class="font-serif-ed text-5xl font-semibold" style="color: var(--burgundy);">₹1,149</span>
+                  <span class="text-xs" style="color: var(--ink-muted);">/ plate</span>
+                </div>
+                <p class="text-sm mt-5 leading-relaxed" style="color: var(--ink-body);">
+                  Upgraded feast adding Premium Paneer Starters, Shahi Curry, Live Poori/Phulka, Live Mithai, Royal Sweet Paan &amp; 1 complimentary Live Counter.
+                </p>
+                <ul class="mt-5 pt-4 border-t space-y-2 text-xs" style="border-color: var(--border-soft); color: var(--ink-body);">
+                  <li>✨ Hammered brass buffet counters &amp; warm counter lighting</li>
+                  <li>🎩 Dedicated Event Captain + full uniformed crew</li>
+                  <li>🌿 Complimentary Sweet/Sada Paan &amp; 1 Live Counter</li>
+                </ul>
+              </div>
+              <button type="button" onclick="pickTierAndOpenMenu('luxe')" class="btn-primary w-full mt-8 text-xs uppercase tracking-[0.18em] font-semibold">
+                Customize Luxe →
+              </button>
+            </div>
+
+            <!-- Maharaja -->
+            <div class="p-8 sm:p-9 rounded-3xl border flex flex-col justify-between" style="background-color: color-mix(in srgb, var(--bg-velvet) 78%, var(--ivory) 5%); border-color: var(--border-dark);">
+              <div>
+                <div class="text-[11px] uppercase tracking-[0.22em]" style="color: var(--brass-glow);">Grand Weddings · Min 150 Guests</div>
+                <h3 class="font-serif-ed text-3xl mt-2">Maharaja Royal</h3>
+                <div class="flex items-baseline gap-2 mt-4 pb-5 border-b tabular-nums" style="border-color: var(--border-dark);">
+                  <span class="font-serif-ed text-5xl" style="color: var(--brass-glow);">₹1,649</span>
+                  <span class="text-xs opacity-75">/ plate</span>
+                </div>
+                <p class="text-sm mt-5 leading-relaxed" style="color: var(--ink-light-soft);">
+                  Flagship banquet with Dual Shahi Curries, Exotic Miniature Desserts, Royal Paan, Bottled Water &amp; 3 complimentary Live Counters.
+                </p>
+                <ul class="mt-5 pt-4 border-t space-y-2 text-xs" style="border-color: var(--border-dark); color: var(--ink-light-soft);">
+                  <li>👑 Grand royal brass &amp; floral counter presentation</li>
+                  <li>👨‍🍳 Senior Captain, Live Counter Chefs &amp; VIP family stewards</li>
+                  <li>💧 200ml bottled water, Royal Paan &amp; 3 Live Counters included</li>
+                </ul>
+              </div>
+              <button type="button" onclick="pickTierAndOpenMenu('maharaja')" class="btn-brass w-full mt-8 text-xs uppercase tracking-[0.18em] font-bold">
+                Customize Maharaja →
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 2: ANIMATED QUALITY, HYGIENE & SERVICE SHOWCASE -->
+      <div class="py-24 lg:py-32" style="background-color: var(--bg-canvas);">
+        <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-12">
+          <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.28em] font-semibold mb-2.5" style="color: var(--brass-text);">Craft, Hygiene &amp; Service</p>
+              <h2 class="font-serif-ed text-4xl sm:text-5xl font-medium leading-tight" style="color: var(--ink-primary);">
+                Pure Ingredients. Spotless Kitchens. Calm Service.
+              </h2>
+            </div>
+            <p class="text-xs uppercase tracking-[0.2em] font-semibold" style="color: var(--ink-muted);">Tap a standard to inspect</p>
+          </div>
+
+          <div class="grid lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+            <!-- Left: Interactive Animated Pillar Controls -->
+            <div id="quality-pillars-list" class="lg:col-span-6 space-y-4">
+              <!-- Populated via JS -->
+            </div>
+
+            <!-- Right: Animated Shaped Visual Stage -->
+            <div class="lg:col-span-6">
+              <div id="quality-visual-stage" class="relative max-w-lg mx-auto">
+                <!-- Populated via JS -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- QUICK ANSWERS ACCORDION -->
+      <div class="py-24 lg:py-28 border-t" style="background-color: var(--bg-warm); border-color: var(--border-soft);">
+        <div class="max-w-4xl mx-auto px-5 sm:px-8 space-y-8">
+          <div class="text-center">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold mb-2" style="color: var(--brass-text);">Good to Know</p>
+            <h2 class="font-serif-ed text-4xl sm:text-5xl font-medium" style="color: var(--ink-primary);">Quick Answers Before You Plan.</h2>
+          </div>
+          <div id="home-faq-accordion" class="divide-y border-y" style="border-color: var(--border-soft);">
+            <!-- Populated via JS -->
+          </div>
+          <div class="text-center pt-2">
+            <button type="button" onclick="navigate('contact')" class="btn-ghost-dark px-7 py-2.5 text-xs uppercase tracking-[0.18em] font-semibold">
+              View All Branches &amp; Contact →
+            </button>
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- =======================================================================
+         PAGE 2: MENUS, PACKAGES, LIVE COUNTERS & EVENT ADD-ONS
+         ======================================================================= -->
+    <section id="view-menus" class="view-section py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-10">
+
+        <!-- Header + Packages / Occasion Mode Switcher -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+          <div class="space-y-2">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold" style="color: var(--brass-text);">Pure Vegetarian Catering Menu</p>
+            <h1 id="menu-page-title" class="font-serif-ed text-4xl sm:text-5xl font-medium" style="color: var(--ink-primary);">Choose Your Package &amp; Dishes.</h1>
+          </div>
+
+          <div class="inline-flex p-1.5 rounded-full border self-start" style="background-color: var(--bg-warm); border-color: var(--border-mid);">
+            <button id="mode-btn-packages" type="button" onclick="switchMenuMode('packages')" class="px-5 py-2.5 rounded-full text-xs font-semibold min-h-[42px] transition">
+              📦 Packages
+            </button>
+            <button id="mode-btn-occasion" type="button" onclick="switchMenuMode('occasion')" class="px-5 py-2.5 rounded-full text-xs font-semibold min-h-[42px] transition">
+              🎉 Occasion Menu
+            </button>
+          </div>
+        </div>
+
+        <!-- MODE A: PACKAGE TIERS (Packages Mode Only) -->
+        <div id="packages-mode-panel" class="space-y-6">
+          <div id="step1-tier-cards" class="grid lg:grid-cols-3 gap-6">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- MODE B: OCCASION ACTIVE BANNER (Occasion Menu Mode Only) -->
+        <div id="occasion-mode-panel" class="hidden p-7 sm:p-9 rounded-3xl border space-y-5" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light); box-shadow: var(--shadow-float);">
+          <!-- Populated via JS -->
+        </div>
+
+        <!-- GUEST COUNT + MEAL EXTRAS BAR (Soft Warm Strip) -->
+        <div class="p-6 sm:p-7 rounded-3xl border flex flex-col lg:flex-row lg:items-center justify-between gap-6" style="background-color: var(--bg-warm); border-color: var(--border-soft);">
+          <div class="flex flex-wrap items-center gap-3">
+            <label for="step1-pax-input" class="text-xs uppercase tracking-[0.2em] font-semibold" style="color: var(--brass-text);">👥 Guests</label>
+            <input id="step1-pax-input" type="number" min="25" max="10000" step="25" value="150" oninput="changePax(this.value)" class="w-28 px-4 py-2.5 rounded-full text-center text-base font-semibold border tabular-nums outline-none" style="background-color: var(--bg-card); border-color: var(--border-mid);" />
+            <div class="flex flex-wrap gap-1.5">
+              <button type="button" onclick="changePax(100)" class="px-3.5 py-2 rounded-full text-xs font-medium border min-h-[40px]" style="background-color: var(--bg-card); border-color: var(--border-soft);">100</button>
+              <button type="button" onclick="changePax(250)" class="px-3.5 py-2 rounded-full text-xs font-medium border min-h-[40px]" style="background-color: var(--bg-card); border-color: var(--border-soft);">250</button>
+              <button type="button" onclick="changePax(500)" class="px-3.5 py-2 rounded-full text-xs font-medium border min-h-[40px]" style="background-color: var(--bg-card); border-color: var(--border-soft);">500</button>
+              <button type="button" onclick="changePax(1000)" class="px-3.5 py-2 rounded-full text-xs font-medium border min-h-[40px]" style="background-color: var(--bg-card); border-color: var(--border-soft);">1000</button>
+            </div>
+          </div>
+
+          <div class="flex flex-wrap gap-2.5">
+            <button id="opt-breakfast" type="button" onclick="toggleBreakfast()" class="px-4 py-2.5 rounded-full text-xs font-semibold border min-h-[44px] transition">+ ☀️ Morning Breakfast (+₹300)</button>
+            <button id="opt-paan" type="button" onclick="togglePaan()" class="px-4 py-2.5 rounded-full text-xs font-semibold border min-h-[44px] transition">+ 🌿 Sweet Paan (+₹25)</button>
+            <button id="opt-water" type="button" onclick="toggleWater()" class="px-4 py-2.5 rounded-full text-xs font-semibold border min-h-[44px] transition">+ 💧 200ml Water (+₹5)</button>
+          </div>
+        </div>
+
+        <!-- COLLAPSIBLE ALWAYS-INCLUDED STAPLES + INCLUDED SERVICES -->
+        <div class="grid lg:grid-cols-2 gap-4">
+          <!-- 7 Free Staples -->
+          <div class="acc-item rounded-2xl border overflow-hidden" style="background-color: var(--bg-card); border-color: var(--border-soft);">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full px-5 py-4 flex items-center justify-between gap-3 text-left min-h-[58px]">
+              <div class="flex items-center gap-2.5">
+                <span class="text-lg">🍚</span>
+                <div>
+                  <div class="text-sm font-semibold" style="color: var(--ink-primary);">Always Included Free (7 Staples)</div>
+                  <div class="text-xs" style="color: var(--ink-muted);">White Rice, Sambar, Rasam, Curd, Pickles, Podis, Papad</div>
+                </div>
+              </div>
+              <svg class="acc-chevron shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="acc-body">
+              <div class="acc-inner">
+                <div id="complimentary-staples-list" class="px-5 pb-5 pt-2 flex flex-wrap gap-2 text-xs border-t" style="border-color: var(--border-soft);">
+                  <!-- Populated via JS -->
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Included Catering Services -->
+          <div class="acc-item rounded-2xl border overflow-hidden" style="background-color: var(--bg-card); border-color: var(--border-soft);">
+            <button type="button" onclick="toggleAccordion(this)" class="w-full px-5 py-4 flex items-center justify-between gap-3 text-left min-h-[58px]">
+              <div class="flex items-center gap-2.5">
+                <span class="text-lg">✨</span>
+                <div>
+                  <div class="text-sm font-semibold flex items-center gap-2" style="color: var(--ink-primary);">
+                    <span>Included Catering Services</span>
+                    <span id="included-services-badge" class="px-2.5 py-0.5 rounded-full text-[10px] uppercase tracking-wider font-semibold" style="background-color: var(--bg-blush); color: var(--burgundy);">Classic Feast</span>
+                  </div>
+                  <div class="text-xs" style="color: var(--ink-muted);">Tap to view servers, vessels &amp; hospitality included</div>
+                </div>
+              </div>
+              <svg class="acc-chevron shrink-0" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="acc-body">
+              <div class="acc-inner">
+                <ul id="included-services-list" class="px-5 pb-5 pt-3 space-y-1.5 text-xs border-t" style="border-color: var(--border-soft); color: var(--ink-body);">
+                  <!-- Populated via JS -->
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- PURE ALABASTER MENU WORKSPACE (DISTINCT CONTRAST FROM VELVET TIER CARDS) -->
+        <div class="p-6 sm:p-8 lg:p-10 rounded-3xl border space-y-7" style="background-color: var(--bg-card); border-color: var(--border-mid); box-shadow: var(--shadow-card);">
+
+          <!-- Top Bar: Wrapped Visible Category Tabs (Left) + Clear Extra Legend & Controls (Right) -->
+          <div class="flex flex-col xl:flex-row xl:items-center justify-between gap-5 pb-6 border-b" style="border-color: var(--border-soft);">
+            <div id="step2-tabs" class="flex flex-wrap gap-2.5">
+              <!-- Populated via JS -->
+            </div>
+
+            <div class="flex flex-wrap items-center gap-3 text-xs">
+              <div class="flex flex-wrap items-center gap-2 px-3.5 py-2 rounded-2xl border" style="background-color: var(--bg-canvas); border-color: var(--border-soft);">
+                <span class="font-semibold" style="color: var(--burgundy);">✓ Included (₹0)</span>
+                <span style="color: var(--border-mid);">|</span>
+                <span class="font-semibold" style="color: var(--brass-text);">+₹ Extra Item</span>
+                <span id="menu-extra-summary" class="tabular-nums font-semibold" style="color: var(--ink-muted);">(0 extras added)</span>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <button type="button" onclick="expandAllCourses()" class="px-3 py-2 rounded-full border font-medium min-h-[38px]" style="border-color: var(--border-soft); color: var(--ink-body);">Open All</button>
+                <button type="button" onclick="collapseAllCourses()" class="px-3 py-2 rounded-full border font-medium min-h-[38px]" style="border-color: var(--border-soft); color: var(--ink-body);">Close All</button>
+                <button type="button" onclick="resetDefaults()" class="px-3 py-2 rounded-full border font-medium min-h-[38px]" style="border-color: var(--border-soft); color: var(--burgundy);">Reset</button>
+              </div>
+            </div>
+          </div>
+
+          <p id="menu-rule-note" class="text-xs font-medium" style="color: var(--ink-muted);"></p>
+
+          <!-- Optional Morning Breakfast Selector Box -->
+          <div id="step2-breakfast-box" class="hidden p-6 rounded-2xl border" style="background-color: var(--bg-warm); border-color: var(--border-brass);"></div>
+
+          <!-- Course Accordions / Live Counters Content -->
+          <div id="step2-content" class="space-y-4">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- CATEGORIZED EVENT ADD-ONS (STAFF · TENT & LIGHTING · STANDS & TABLES · EXTRA PLATES) -->
+        <div class="p-6 sm:p-8 lg:p-10 rounded-3xl border space-y-6" style="background-color: var(--bg-warm); border-color: var(--border-brass);">
+          <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.24em] font-semibold" style="color: var(--brass-text);">Optional Event Arrangements</p>
+              <h2 class="font-serif-ed text-3xl sm:text-4xl font-medium mt-1" style="color: var(--ink-primary);">Need Extra Staff, Tent, Stands or Plates?</h2>
+            </div>
+            <span id="menu-addons-total-pill" class="px-4 py-2 rounded-full text-xs font-bold border self-start sm:self-auto tabular-nums" style="background-color: var(--bg-card); border-color: var(--border-brass); color: var(--burgundy);">
+              No Add-Ons Selected
+            </span>
+          </div>
+
+          <div id="menu-addons-tabs" class="flex flex-wrap gap-2.5">
+            <!-- Populated via JS -->
+          </div>
+
+          <div id="menu-addons-grid" class="grid md:grid-cols-2 gap-4">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+        <!-- STICKY ESTIMATE & PRE-ORDER ACTION BAR -->
+        <div class="p-6 sm:p-7 rounded-3xl border flex flex-col md:flex-row md:items-center justify-between gap-5" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light); box-shadow: var(--shadow-float);">
+          <div class="flex flex-wrap items-center gap-x-8 gap-y-3 tabular-nums">
+            <div>
+              <div class="text-[10px] uppercase tracking-[0.22em]" style="color: var(--brass-glow);">Per Plate</div>
+              <div id="bar-plate" class="font-serif-ed text-3xl font-semibold">₹749</div>
+            </div>
+            <div>
+              <div class="text-[10px] uppercase tracking-[0.22em]" style="color: var(--brass-glow);">Guests</div>
+              <div id="bar-pax" class="font-serif-ed text-3xl font-semibold">150</div>
+            </div>
+            <div>
+              <div class="text-[10px] uppercase tracking-[0.22em]" style="color: var(--brass-glow);">Grand Estimate</div>
+              <div class="flex items-baseline gap-2.5">
+                <span id="bar-total" class="font-serif-ed text-3xl sm:text-4xl font-semibold" style="color: var(--brass-glow);">₹1,12,350</span>
+                <span id="bar-extra-badge" class="text-[11px] px-2.5 py-0.5 rounded-full border" style="border-color: var(--border-dark); color: var(--ink-light-soft);">0 Extras</span>
+              </div>
+            </div>
+          </div>
+
+          <button type="button" onclick="navigate('preorder')" class="btn-brass px-8 py-3.5 text-xs uppercase tracking-[0.18em] font-bold shrink-0">
+            Proceed to Pre-Order →
+          </button>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         PAGE 3: OCCASIONS (INSTANT CURATED DEFAULT MENUS)
+         ======================================================================= -->
+    <section id="view-occasions" class="view-section py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-10">
+        <div class="max-w-2xl space-y-3">
+          <p class="text-[11px] uppercase tracking-[0.28em] font-semibold" style="color: var(--brass-text);">Curated By Celebration</p>
+          <h1 class="font-serif-ed text-4xl sm:text-6xl font-medium leading-[1.06]" style="color: var(--ink-primary);">Select Your Occasion.</h1>
+          <p class="text-sm sm:text-base leading-relaxed" style="color: var(--ink-body);">
+            Every celebration comes with a chef-curated menu and complete service crew ready to go. Enter your guest count to pre-order directly or swap dishes to match your family's taste.
+          </p>
+        </div>
+
+        <div id="occ-pills" class="flex gap-2.5 overflow-x-auto no-scrollbar pb-1">
+          <!-- Populated via JS -->
+        </div>
+
+        <div id="occ-stage">
+          <!-- Populated via JS -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         PAGE 4: DEDICATED PRE-ORDER, VENUE LOCATION & LIVE BOOKING TRACKER
+         ======================================================================= -->
+    <section id="view-preorder" class="view-section py-14 lg:py-20">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-10">
+
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 pb-6 border-b" style="border-color: var(--border-soft);">
+          <div class="space-y-2">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold" style="color: var(--brass-text);">Event Booking &amp; Venue Dispatch</p>
+            <h1 class="font-serif-ed text-4xl sm:text-5xl font-medium" style="color: var(--ink-primary);">Finalize Your Pre-Order.</h1>
+          </div>
+          <button id="new-order-btn" type="button" onclick="clearSavedBooking()" class="hidden btn-ghost-dark px-6 py-2.5 text-xs uppercase tracking-[0.16em] font-semibold self-start sm:self-auto">
+            + Start New Pre-Order
+          </button>
+        </div>
+
+        <!-- LIVE BOOKING STATUS TRACKER (SHOWN AFTER SUBMIT) -->
+        <div id="booking-status-view" class="hidden space-y-8">
+          <div class="p-7 sm:p-10 rounded-3xl border space-y-7" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light); box-shadow: var(--shadow-float);">
+            <div class="flex flex-col md:flex-row md:items-center justify-between gap-4 pb-6 border-b" style="border-color: var(--border-dark);">
+              <div>
+                <div class="text-[11px] uppercase tracking-[0.24em] font-semibold" style="color: var(--brass-glow);">Official Booking Reference</div>
+                <div id="st-ref" class="font-serif-ed text-4xl font-semibold mt-1 tabular-nums">SJC-2026-0000</div>
+                <p id="st-meta" class="text-sm mt-1.5" style="color: var(--ink-light-soft);"></p>
+              </div>
+              <span id="st-badge" class="px-5 py-2.5 rounded-full text-xs uppercase tracking-[0.2em] font-bold self-start md:self-auto" style="background-color: var(--brass-glow); color: var(--bg-velvet-deep);">
+                ⏳ Pending
+              </span>
+            </div>
+
+            <div id="st-milestones" class="grid md:grid-cols-3 gap-4">
+              <!-- Populated via JS -->
+            </div>
+
+            <div class="pt-4 border-t flex flex-wrap items-center justify-between gap-3 text-xs" style="border-color: var(--border-dark);">
+              <span style="color: var(--ink-light-soft);">Preview Booking Stage:</span>
+              <div class="flex flex-wrap gap-2">
+                <button id="demo-st-pending" type="button" onclick="setOrderStatus('pending')" class="px-4 py-2 rounded-full border font-semibold min-h-[40px]">Pending</button>
+                <button id="demo-st-confirmed" type="button" onclick="setOrderStatus('confirmed')" class="px-4 py-2 rounded-full border font-semibold min-h-[40px]">Confirmed</button>
+                <button id="demo-st-paid" type="button" onclick="setOrderStatus('paid')" class="px-4 py-2 rounded-full border font-semibold min-h-[40px]">Payment Done</button>
+              </div>
+            </div>
+          </div>
+
+          <div class="p-7 sm:p-9 rounded-3xl border space-y-6" style="background-color: var(--bg-card); border-color: var(--border-mid);">
+            <div class="flex flex-wrap items-center justify-between gap-4">
+              <h2 class="font-serif-ed text-3xl font-medium" style="color: var(--ink-primary);">Kitchen Order Slip</h2>
+              <div class="flex flex-wrap gap-2.5 no-print">
+                <a id="st-wa-link" href="#" target="_blank" rel="noopener noreferrer" class="btn-primary px-6 py-3 text-xs uppercase tracking-[0.16em] font-semibold flex items-center justify-center">
+                  Send on WhatsApp →
+                </a>
+                <button type="button" onclick="copyTicket()" class="btn-ghost-dark px-5 py-3 text-xs uppercase tracking-[0.16em] font-semibold">Copy Slip</button>
+                <button type="button" onclick="window.print()" class="btn-ghost-dark px-5 py-3 text-xs uppercase tracking-[0.16em] font-semibold">Print</button>
+              </div>
+            </div>
+            <pre id="st-ticket" class="p-6 rounded-2xl border text-xs sm:text-sm leading-relaxed overflow-x-auto whitespace-pre-wrap font-mono" style="background-color: var(--bg-canvas); border-color: var(--border-soft); color: var(--ink-primary);"></pre>
+          </div>
+        </div>
+
+        <!-- PRE-ORDER FORM + LIVE BILLING LEDGER -->
+        <div id="preorder-form-grid" class="grid lg:grid-cols-12 gap-8 lg:gap-10 items-start">
+
+          <!-- Left Column: Host Details, Venue Address & Categorized Add-Ons -->
+          <div class="lg:col-span-6 space-y-8">
+
+            <!-- Card 1: Host & Venue Form -->
+            <form onsubmit="submitPreOrder(event)" class="p-7 sm:p-9 rounded-3xl border space-y-6" style="background-color: var(--bg-card); border-color: var(--border-mid); box-shadow: var(--shadow-card);">
+              <div>
+                <p class="text-[11px] uppercase tracking-[0.24em] font-semibold" style="color: var(--brass-text);">Step 1 · Host &amp; Venue</p>
+                <h2 class="font-serif-ed text-3xl font-medium mt-1" style="color: var(--ink-primary);">Where Should We Serve?</h2>
+              </div>
+
+              <!-- Service Format + Satvik -->
+              <div class="space-y-3">
+                <div class="text-xs uppercase tracking-[0.18em] font-semibold" style="color: var(--ink-muted);">Dining Format</div>
+                <div class="grid sm:grid-cols-3 gap-2.5">
+                  <button id="srv-buffet" type="button" onclick="setService('Royal Brass Buffet')" class="px-4 py-3 rounded-2xl border text-xs font-semibold min-h-[46px] transition">✨ Brass Buffet</button>
+                  <button id="srv-leaf" type="button" onclick="setService('Banana Leaf Sit-Down')" class="px-4 py-3 rounded-2xl border text-xs font-semibold min-h-[46px] transition">🌿 Banana Leaf</button>
+                  <button id="srv-hotbox" type="button" onclick="setService('Hot-Box Home Delivery')" class="px-4 py-3 rounded-2xl border text-xs font-semibold min-h-[46px] transition">🚚 Hot-Box Delivery</button>
+                </div>
+                <button id="srv-satvik" type="button" onclick="toggleSatvik()" class="w-full px-4 py-3 rounded-2xl border text-xs font-semibold min-h-[46px] transition text-left">
+                  🌿 Satvik (No Onion &amp; Garlic): OFF
+                </button>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5">
+                  <label for="f-name" class="text-xs font-semibold" style="color: var(--ink-primary);">Host Full Name *</label>
+                  <input id="f-name" type="text" required placeholder="e.g. Srinivas Rao" class="w-full px-4 py-3 rounded-2xl border text-sm outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);" />
+                </div>
+                <div class="space-y-1.5">
+                  <label for="f-phone" class="text-xs font-semibold" style="color: var(--ink-primary);">Mobile / WhatsApp *</label>
+                  <input id="f-phone" type="tel" required placeholder="e.g. 98480 12345" class="w-full px-4 py-3 rounded-2xl border text-sm tabular-nums outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);" />
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5">
+                  <label for="f-date" class="text-xs font-semibold" style="color: var(--ink-primary);">Event Date *</label>
+                  <input id="f-date" type="date" required class="w-full px-4 py-3 rounded-2xl border text-sm tabular-nums outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);" />
+                </div>
+                <div class="space-y-1.5">
+                  <label for="f-session" class="text-xs font-semibold" style="color: var(--ink-primary);">Meal Session</label>
+                  <select id="f-session" class="w-full px-4 py-3 rounded-2xl border text-sm outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);">
+                    <option>Lunch / Muhurtham</option>
+                    <option>Dinner / Reception</option>
+                    <option>Morning Tiffin + Lunch</option>
+                    <option>Evening High Tea &amp; Dinner</option>
+                    <option>Full-Day Wedding Service</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="grid sm:grid-cols-2 gap-4">
+                <div class="space-y-1.5">
+                  <label for="f-locality" class="text-xs font-semibold" style="color: var(--ink-primary);">Hyderabad Locality</label>
+                  <select id="f-locality" class="w-full px-4 py-3 rounded-2xl border text-sm outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);">
+                    <option>Dilsukhnagar</option>
+                    <option>Kothapet / Chaitanyapuri</option>
+                    <option>LB Nagar / Nagole</option>
+                    <option>Malakpet / Koti</option>
+                    <option>Uppal / Tarnaka</option>
+                    <option>Jubilee Hills / Banjara Hills</option>
+                    <option>Gachibowli / Madhapur</option>
+                    <option>Secunderabad / Begumpet</option>
+                    <option>Other Hyderabad Area</option>
+                  </select>
+                </div>
+                <div class="space-y-1.5">
+                  <label for="f-pin" class="text-xs font-semibold" style="color: var(--ink-primary);">Pincode (Optional)</label>
+                  <input id="f-pin" type="text" maxlength="6" placeholder="500060" class="w-full px-4 py-3 rounded-2xl border text-sm tabular-nums outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);" />
+                </div>
+              </div>
+
+              <div class="space-y-1.5">
+                <label for="f-address" class="text-xs font-semibold" style="color: var(--ink-primary);">Function Hall / Delivery Address *</label>
+                <textarea id="f-address" rows="3" required placeholder="Function hall name, house/flat number, road &amp; nearest landmark..." class="w-full px-4 py-3 rounded-2xl border text-sm outline-none" style="background-color: var(--bg-canvas); border-color: var(--border-mid);"></textarea>
+              </div>
+
+              <p id="f-error" class="hidden text-xs font-semibold px-4 py-3 rounded-2xl" style="background-color: var(--bg-blush); color: var(--burgundy);"></p>
+
+              <button type="submit" class="btn-primary w-full py-4 text-xs uppercase tracking-[0.18em] font-bold">
+                Submit Pre-Order &amp; Generate Slip →
+              </button>
+            </form>
+
+            <!-- Card 2: Categorized Event Add-Ons (Staff, Tent, Stands, Extra Plates) -->
+            <div id="staff-card" class="p-7 sm:p-9 rounded-3xl border space-y-5" style="background-color: var(--bg-card); border-color: var(--border-brass); box-shadow: var(--shadow-card);">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <div>
+                  <p class="text-[11px] uppercase tracking-[0.24em] font-semibold" style="color: var(--brass-text);">Step 2 · Optional Add-Ons</p>
+                  <h2 class="font-serif-ed text-3xl font-medium mt-0.5" style="color: var(--ink-primary);">Staff, Tent, Stands &amp; Plates</h2>
+                </div>
+                <span id="base-staff-badge" class="px-3.5 py-1.5 rounded-full text-xs font-semibold" style="background-color: var(--bg-blush); color: var(--burgundy);">
+                  Includes Uniformed Servers
+                </span>
+              </div>
+
+              <div id="preorder-addons-tabs" class="flex flex-wrap gap-2">
+                <!-- Populated via JS -->
+              </div>
+
+              <div id="extra-staff-controls" class="space-y-3">
+                <!-- Populated via JS -->
+              </div>
+            </div>
+
+          </div>
+
+          <!-- Right Column: Spacious Event Billing & Collapsible Menu Ledger -->
+          <div class="lg:col-span-6 lg:sticky lg:top-24">
+            <div id="preorder-summary" class="p-7 sm:p-9 rounded-3xl border space-y-6" style="background-color: var(--bg-card); border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+              <!-- Populated via JS -->
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         PAGE 5: CONTACT & ALTERNATING BRANCH SHOWCASE
+         ======================================================================= -->
+    <section id="view-contact" class="view-section py-16 lg:py-24">
+      <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-20">
+
+        <!-- Spacious Minimal Header -->
+        <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-8 pb-10 border-b" style="border-color: var(--border-soft);">
+          <div class="max-w-2xl space-y-3">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold" style="color: var(--brass-text);">One Owner · Three Hyderabad Kitchens</p>
+            <h1 class="font-serif-ed text-4xl sm:text-6xl font-medium leading-[1.05]" style="color: var(--ink-primary);">
+              Dispatched Fresh From Your Nearest Branch.
+            </h1>
+            <p class="text-sm sm:text-base leading-relaxed" style="color: var(--ink-body);">
+              Same founder recipes and hygiene across every hub, led by dedicated branch managers. Select a branch to view its kitchen, reception gallery, and team.
+            </p>
+          </div>
+          <div class="flex flex-wrap gap-3 shrink-0">
+            <a href="tel:+919014190641" class="btn-primary px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold tabular-nums flex items-center justify-center">
+              📞 090141 90641
+            </a>
+            <a href="https://wa.me/919014190641?text=Namaste%20Sri%20Jagadamba%20Caterers%2C%20I%20would%20like%20to%20enquire%20about%20catering." target="_blank" rel="noopener noreferrer" class="btn-ghost-dark px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold flex items-center justify-center">
+              WhatsApp Desk
+            </a>
+          </div>
+        </div>
+
+        <!-- 3 Branches: Alternating Image-Left / Image-Right Editorial Rows -->
+        <div id="contact-branches-list" class="space-y-20 lg:space-y-28">
+          <!-- Populated via JS -->
+        </div>
+
+        <!-- Full FAQ Accordion -->
+        <div class="max-w-4xl mx-auto pt-8 border-t space-y-6" style="border-color: var(--border-soft);">
+          <div class="text-center">
+            <p class="text-[11px] uppercase tracking-[0.28em] font-semibold mb-2" style="color: var(--brass-text);">Frequently Asked</p>
+            <h2 class="font-serif-ed text-4xl font-medium" style="color: var(--ink-primary);">Common Questions.</h2>
+          </div>
+          <div id="contact-faq-accordion" class="divide-y border-y" style="border-color: var(--border-soft);">
+            <!-- Populated via JS -->
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- =======================================================================
+         PAGE 6: DEDICATED BRANCH DETAIL VIEW (KITCHEN & RECEPTION GALLERIES)
+         ======================================================================= -->
+    <section id="view-branch" class="view-section py-14 lg:py-20">
+      <div id="branch-detail-root" class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12 space-y-16">
+        <!-- Populated via JS -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- =========================================================================
+       MINIMAL FOOTER
+       ========================================================================= -->
+  <footer class="border-t pt-16 pb-24 lg:pb-14" style="background-color: var(--bg-velvet-deep); border-color: var(--border-dark); color: var(--ink-light);">
+    <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-12">
+      <div class="grid md:grid-cols-3 gap-10 pb-12 border-b" style="border-color: var(--border-dark);">
+        <div class="space-y-3">
+          <div class="font-serif-ed text-3xl">Sri Jagadamba Caterers</div>
+          <p class="text-xs leading-relaxed" style="color: var(--ink-light-soft);">
+            Ratna Nath Residency, Sai Baba Temple Rd, P &amp; T Colony, Dilsukhnagar, Hyderabad 500060.
+          </p>
+          <p class="text-xs tabular-nums font-semibold"><a href="tel:+919014190641" style="color: var(--brass-glow);">+91 90141 90641</a></p>
+        </div>
+
+        <div class="flex flex-col items-start gap-2.5 text-xs uppercase tracking-[0.16em]">
+          <div class="mb-2" style="color: var(--brass-glow);">Explore</div>
+          <button type="button" onclick="navigate('home')" style="color: var(--ink-light-soft);">Home</button>
+          <button type="button" onclick="navigate('menus')" style="color: var(--ink-light-soft);">Menus &amp; Live Counters</button>
+          <button type="button" onclick="navigate('occasions')" style="color: var(--ink-light-soft);">Occasions</button>
+          <button type="button" onclick="navigate('preorder')" style="color: var(--ink-light-soft);">Pre-Order &amp; Track</button>
+          <button type="button" onclick="navigate('contact')" style="color: var(--ink-light-soft);">Contact &amp; FAQ</button>
+        </div>
+
+        <div class="space-y-4 text-xs">
+          <div class="uppercase tracking-[0.16em]" style="color: var(--brass-glow);">Hospitality Desk</div>
+          <p class="leading-relaxed" style="color: var(--ink-light-soft);">Open daily 9:00 AM – 10:00 PM for menu tastings &amp; consultations. Early Muhurtham service available by prior booking.</p>
+          <button type="button" onclick="replayCurtain()" class="px-5 py-2.5 rounded-full border text-[11px] uppercase tracking-widest min-h-[44px]" style="border-color: var(--border-dark); color: var(--ink-light-soft);">
+            ↻ Replay Grand Curtain
+          </button>
+        </div>
+      </div>
+
+      <div class="pt-7 flex flex-col sm:flex-row justify-between gap-2 text-[11px]" style="color: var(--ink-light-soft);">
+        <span>© 2026 Sri Jagadamba Caterers · Dilsukhnagar, Hyderabad</span>
+        <span>Pure Vegetarian Outdoor &amp; Event Catering</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Mobile Bottom Quick Action Bar -->
+  <div id="mobile-sticky" class="lg:hidden fixed bottom-0 left-0 right-0 z-40 border-t px-4 py-2.5 flex gap-2.5" style="background-color: var(--bg-canvas); border-color: var(--border-mid);">
+    <a href="tel:+919014190641" class="btn-ghost-dark flex-1 flex items-center justify-center text-xs uppercase tracking-widest font-semibold">Call</a>
+    <button type="button" onclick="navigate('preorder')" class="btn-primary flex-[1.7] flex items-center justify-center gap-2 text-xs uppercase tracking-widest font-bold tabular-nums">
+      Pre-Order · <span id="mob-plate-pill">₹749</span>
+    </button>
+  </div>
+
+  <!-- =========================================================================
+       APPLICATION LOGIC
+       ========================================================================= -->
+  <script>
+    function fallbackPhoto(img, label) {
+      img.onerror = null;
+      const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="800" height="600" viewBox="0 0 800 600">
+        <rect width="800" height="600" fill="#4A1219"/>
+        <text x="400" y="308" text-anchor="middle" fill="#FAF6F0" font-family="Georgia, serif" font-size="28" font-style="italic">${label}</text>
+      </svg>`;
+      img.src = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(svg);
+    }
+
+    /* =========================================================================
+       1. CENTER-SPLIT SILK CURTAIN (1.1s HOLD -> SMOOTH HORIZONTAL PARTING)
+       ========================================================================= */
+    function runCurtain() {
+      const el = document.getElementById('silk-curtain');
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        el.classList.add('is-lifting', 'is-gone');
+        document.body.classList.add('curtain-open');
+        return;
+      }
+      el.classList.remove('is-lifting', 'is-gone');
+      document.body.classList.remove('curtain-open');
+      clearTimeout(window._c1);
+      clearTimeout(window._c2);
+      window._c1 = setTimeout(liftCurtain, 1100);
+    }
+
+    function liftCurtain() {
+      const el = document.getElementById('silk-curtain');
+      el.classList.add('is-lifting');
+      document.body.classList.add('curtain-open');
+      clearTimeout(window._c2);
+      window._c2 = setTimeout(() => el.classList.add('is-gone'), 1220);
+    }
+
+    function replayCurtain() {
+      window.scrollTo({ top: 0, behavior: 'instant' });
+      navigate('home');
+      runCurtain();
+    }
+
+    /* =========================================================================
+       2. ANIMATED INCREASING METRICS COUNTER
+       ========================================================================= */
+    function initMetricsCounter() {
+      const band = document.getElementById('metrics-band');
+      if (!band) return;
+      const nums = band.querySelectorAll('.metric-num');
+      let started = false;
+
+      const animateNums = () => {
+        if (started) return;
+        started = true;
+        const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+        nums.forEach(el => {
+          const target = parseFloat(el.dataset.target || '0');
+          const decimals = parseInt(el.dataset.decimals || '0', 10);
+          if (reduced) {
+            el.textContent = decimals ? target.toFixed(decimals) : Math.round(target).toLocaleString('en-IN');
+            return;
+          }
+          const duration = 1100;
+          const startTime = performance.now();
+          const tick = now => {
+            const progress = Math.min(1, (now - startTime) / duration);
+            const eased = 1 - Math.pow(1 - progress, 3);
+            const current = target * eased;
+            el.textContent = decimals ? current.toFixed(decimals) : Math.round(current).toLocaleString('en-IN');
+            if (progress < 1) requestAnimationFrame(tick);
+          };
+          requestAnimationFrame(tick);
+        });
+      };
+
+      if ('IntersectionObserver' in window) {
+        const io = new IntersectionObserver(entries => {
+          if (entries.some(e => e.isIntersecting)) {
+            animateNums();
+            io.disconnect();
+          }
+        }, { threshold: 0.2 });
+        io.observe(band);
+      } else {
+        animateNums();
+      }
+    }
+
+    /* =========================================================================
+       3. DATA CATALOG (PACKAGES + ALWAYS-INCLUDED STAPLES + EXTRA STAFF + OCCASIONS)
+       ========================================================================= */
+    const COMPLIMENTARY_STAPLES = [
+      { icon: '🍚', name: 'Steamed White Rice' },
+      { icon: '🥣', name: 'Traditional Sambar' },
+      { icon: '🍅', name: 'Tomato / Pepper Rasam' },
+      { icon: '🥛', name: 'Fresh Thick Curd' },
+      { icon: '🫙', name: 'Assorted Telugu Pickles' },
+      { icon: '🌶️', name: 'Traditional Podis & Ghee' },
+      { icon: '🫓', name: 'Crisp Papad & Fryums' }
+    ];
+
+    const ADDON_CATEGORIES = [
+      { id: 'staff', icon: '👔', label: 'Staff' },
+      { id: 'tent', icon: '⛺', label: 'Tent & Lighting' },
+      { id: 'stands', icon: '🪑', label: 'Stands & Tables' },
+      { id: 'plates', icon: '🍽️', label: 'Extra Plates' }
+    ];
+
+    const EVENT_ADDONS = [
+      // Staff
+      { id: 'captain', cat: 'staff', icon: '🎩', name: 'Extra Event Captain / Supervisor', desc: 'Oversees timing, VIP tables & buffet replenishment', rate: 1500, unit: 'per event' },
+      { id: 'server', cat: 'staff', icon: '🍽️', name: 'Extra Uniformed Serving Staff', desc: 'Ideal for rapid banana-leaf or large family dining', rate: 900, unit: 'per event' },
+      { id: 'chef', cat: 'staff', icon: '👨‍🍳', name: 'Dedicated Live Counter Chef', desc: 'Extra chef for faster service during peak rush', rate: 1400, unit: 'per event' },
+      { id: 'steward', cat: 'staff', icon: '✨', name: 'Extra Clearing & Utility Steward', desc: 'Keeps dining halls spotless throughout the feast', rate: 700, unit: 'per event' },
+      // Tent & Lighting
+      { id: 'shamiyana', cat: 'tent', icon: '⛺', name: 'Waterproof German Shamiyana Tent', desc: 'Spacious covered dining canopy with clean side drapes', rate: 8500, unit: 'per setup' },
+      { id: 'lighting', cat: 'tent', icon: '💡', name: 'Warm Banquet & Buffet Lighting', desc: 'Soft chandelier & counter focus lighting for evening events', rate: 4500, unit: 'per setup' },
+      { id: 'cooler', cat: 'tent', icon: '❄️', name: 'Jumbo Mist Fan / Air Cooler', desc: 'Keeps outdoor tent and dining seating comfortable', rate: 1200, unit: 'per unit' },
+      { id: 'carpet', cat: 'tent', icon: '🏮', name: 'Red Carpet & Brass Entrance Lamps', desc: 'Traditional auspicious welcome pathway for guests', rate: 3000, unit: 'per setup' },
+      // Stands & Tables
+      { id: 'roundtable', cat: 'stands', icon: '🪑', name: 'Round Dining Table + 8 Chairs', desc: 'Dressed with ivory cloth & maroon runner', rate: 1200, unit: 'per set' },
+      { id: 'buffetstand', cat: 'stands', icon: '🏛️', name: 'Extra Brass Buffet Counter Stand', desc: 'Additional counter length to prevent guest queues', rate: 2000, unit: 'per stand' },
+      { id: 'viptable', cat: 'stands', icon: '👑', name: 'VIP Family Dining Setup (12 Seats)', desc: 'Dedicated reserved family table with brass tableware', rate: 2500, unit: 'per setup' },
+      { id: 'waterstand', cat: 'stands', icon: '💧', name: 'Chilled Drinking Water Stand', desc: 'Separate drinking water counter with steel tumblers', rate: 600, unit: 'per stand' },
+      // Extra Plates & Crockery
+      { id: 'ceramicplates', cat: 'plates', icon: '🍽️', name: 'Extra Bone-China Plates (Pack of 50)', desc: 'Sanitized premium dinner & quarter plates', rate: 1500, unit: 'per 50' },
+      { id: 'bananaleaves', cat: 'plates', icon: '🌿', name: 'Extra Fresh Banana Leaves (Pack of 50)', desc: 'Large washed feast-grade banana leaves', rate: 650, unit: 'per 50' },
+      { id: 'cutlerypack', cat: 'plates', icon: '🥄', name: 'Extra Steel Spoons & Glasses (Pack of 50)', desc: 'Polished stainless steel cutlery & tumblers', rate: 900, unit: 'per 50' },
+      { id: 'chafingset', cat: 'plates', icon: '🍲', name: 'Extra Brass Chafing Dish Set', desc: 'Warm serving vessel with fuel burners & ladles', rate: 1100, unit: 'per unit' }
+    ];
+
+    const TIERS = {
+      classic: {
+        id: 'classic', name: 'Classic Feast', price: 749, strike: 799, minPax: 100,
+        note: '19-course traditional vegetarian spread',
+        alongWithFood: ['Uniformed serving team & 1-hr passed snacks', 'Chafing dishes, crockery & fresh banana leaves', 'Mineral water in glasses & hall table clearance'],
+        includedPaan: false, includedWater: false, freeCounters: 0,
+        quotas: {
+          welcomeDrink: 1, salads: 2, soup: 1, welcomeStarters: 2, premiumStarters: 0,
+          paneerCurries: 1, shahiCurries: 0, vegCurries: 1, fryOptions: 1,
+          biryaniPulao: 1, southIndianRice: 1, breads: 2, liveBreads: 0,
+          dal: 1, pachadi: 1, desserts: 1, premiumDesserts: 0, exoticDesserts: 0, iceCream: 1
+        }
+      },
+      luxe: {
+        id: 'luxe', name: 'Luxe Celebration', price: 1149, strike: null, minPax: 100,
+        note: 'Adds Shahi Curry, Premium Starters, Paan & 1 Free Live Counter',
+        alongWithFood: ['Hammered brass buffet setup & warm counter lighting', 'Dedicated Event Captain + full uniformed staff', 'Sweet/Sada Paan & 1 Live Counter included'],
+        includedPaan: true, includedWater: false, freeCounters: 1,
+        quotas: {
+          welcomeDrink: 2, salads: 3, soup: 2, welcomeStarters: 2, premiumStarters: 2,
+          paneerCurries: 1, shahiCurries: 1, vegCurries: 2, fryOptions: 1,
+          biryaniPulao: 1, southIndianRice: 1, breads: 3, liveBreads: 1,
+          dal: 1, pachadi: 1, desserts: 1, premiumDesserts: 1, exoticDesserts: 0, iceCream: 1
+        }
+      },
+      maharaja: {
+        id: 'maharaja', name: 'Maharaja Royal', price: 1649, strike: null, minPax: 150,
+        note: 'Flagship wedding feast with Exotic Mithai, Water & 3 Free Counters',
+        alongWithFood: ['Grand royal brass & floral counter styling', 'Senior Captain, Live Chefs & VIP family stewards', 'Royal Paan, 200ml Bottled Water & 3 Live Counters included'],
+        includedPaan: true, includedWater: true, freeCounters: 3,
+        quotas: {
+          welcomeDrink: 3, salads: 4, soup: 2, welcomeStarters: 3, premiumStarters: 3,
+          paneerCurries: 2, shahiCurries: 2, vegCurries: 2, fryOptions: 2,
+          biryaniPulao: 2, southIndianRice: 1, breads: 3, liveBreads: 2,
+          dal: 2, pachadi: 2, desserts: 2, premiumDesserts: 2, exoticDesserts: 1, iceCream: 2
+        }
+      }
+    };
+
+    const MENU_TABS = [
+      { id: 'Welcome & Salads', icon: '🥂' },
+      { id: 'Starters', icon: '🥟' },
+      { id: 'Mains & Rice', icon: '🍛' },
+      { id: 'Sweets & Paan', icon: '🍮' },
+      { id: 'Live Counters', icon: '🎪' }
+    ];
+
+    const MENU_CATS = [
+      { key: 'welcomeDrink', icon: '🥂', title: 'Welcome Drinks', tab: 'Welcome & Salads', extra: 30,
+        items: ['Fruit Punch', 'Mango Mania', 'Blue Angel', 'Orange Blossom', 'Jal Jeera', 'Mint Mojito', 'Strawberry Ripples', 'Masala Shikanji', 'Kesari Thandai', 'Assorted Soft Drinks', 'Pine Apple Panna', 'Raw Mango Panna', 'Black Grape Juice', 'Water Melon Sabja Juice', 'Chilly Guava Juice', 'Hot / Cold Badam Milk', 'Masala Butter Milk', 'Masala Chaach', 'Tulsi Mint Sabja Lemonade'],
+        defaults: ['Hot / Cold Badam Milk', 'Kesari Thandai', 'Water Melon Sabja Juice'] },
+      { key: 'salads', icon: '🥗', title: 'Salads', tab: 'Welcome & Salads', extra: 40,
+        items: ['Green Salad', 'Laccha Onion Salad', 'Sprouted Salad', 'Russian Salad', 'Japanese Pasta Salad', 'Kala Channa Salad', 'Three Beans Salad', 'Corn Tomato & Peanut Salad', 'Moong Dal Carrot Kosambari', 'Cucumber Yoghurt Salad', 'German Potato Salad', 'Kimchi Salad', 'Aloo Anardhana Chat', 'Aloo Papdi Chat', 'Boiled Peanut Masala'],
+        defaults: ['Green Salad', 'Moong Dal Carrot Kosambari', 'Corn Tomato & Peanut Salad', 'Russian Salad'] },
+      { key: 'soup', icon: '🍲', title: 'Soups & Rasam', tab: 'Welcome & Salads', extra: 40,
+        items: ['Veg Hot & Sour', 'Veg Manchow', 'Sweet Corn Veg Soup', 'Cream of Tomato', 'Lemon Coriander', 'Tomato Rasam', 'Pepper Rasam'],
+        defaults: ['Sweet Corn Veg Soup', 'Lemon Coriander'] },
+
+      { key: 'welcomeStarters', icon: '🥟', title: 'Welcome Veg Starters', tab: 'Starters', extra: 40,
+        items: ['Veg Manchuria', 'Veg Shanghai Rolls', 'Veg Gold Coin', 'Veg Spring Rolls', 'Gobi 65', 'Gobi Manchuria', 'Chilli Gobi', 'Tandoori Gobi', 'Tandoori Aloo', 'Aloo 65', 'Corn Methi Tikki', 'Onion Pakoda', 'Mix Veg Pakoda', 'Mirchi Bajji', 'Banana Bajji', 'Cut Mirchi', 'Veg Shammi Kebab', 'Veg Sheek Kebab', 'Hara Bhara Kebab', 'Dal Wada', 'Masala Dal Wada', 'Cocktail Samosa', 'Garelu'],
+        defaults: ['Hara Bhara Kebab', 'Veg Spring Rolls', 'Garelu'] },
+      { key: 'premiumStarters', icon: '🧀', title: 'Premium Starters (Paneer & Mushroom)', tab: 'Starters', extra: 60,
+        items: ['Paneer 65', 'Paneer Majestic', 'Paneer Kurkure', 'Paneer Tikka', 'Malai Paneer Tikka', 'Chilli Paneer', 'Schezwan Paneer', 'Baby Corn Manchuria', 'Baby Corn Tempura', 'Chilli Baby Corn', 'Chilli Mushroom', 'Mushroom Salt & Pepper', 'Veg Cheese Shots'],
+        defaults: ['Paneer Majestic', 'Malai Paneer Tikka', 'Veg Cheese Shots'] },
+
+      { key: 'paneerCurries', icon: '🍛', title: 'Paneer Curries', tab: 'Mains & Rice', extra: 60,
+        items: ['Paneer Methi Chaman', 'Paneer Lababdar', 'Paneer Makhanwala', 'Paneer Kofta Curry', 'Paneer Chatpata', 'Paneer Chettinad', 'Paneer Mutter', 'Paneer Butter Masala', 'Paneer Tikka Masala', 'Kadai Paneer', 'Palak Paneer', 'Chole Paneer', 'Achari Paneer'],
+        defaults: ['Paneer Butter Masala', 'Paneer Methi Chaman'] },
+      { key: 'shahiCurries', icon: '👑', title: 'Shahi Curries', tab: 'Mains & Rice', extra: 60,
+        items: ['Paneer Kaju Masala', 'Mushroom Masala', 'Phool Makhana Mutter Curry', 'Kaju Tomato Curry', 'Shahi Kofta Curry'],
+        defaults: ['Paneer Kaju Masala', 'Kaju Tomato Curry'] },
+      { key: 'vegCurries', icon: '🥘', title: 'Veg Curries', tab: 'Mains & Rice', extra: 40,
+        items: ['Nizami Handi', 'Navratan Korma', 'Malai Methi Mutter', 'Baby Corn Capsicum Masala', 'Kadai Veg', 'Veg Chatpata', 'Veg Kolhapuri', 'Veg Kofta Curry', 'Veg Jalfrezi', 'Dum Aloo Kashmiri', 'Dum Aloo Punjabi', 'Aloo Jeera', 'Aloo Methi', 'Aloo Gobi Adraki', 'Achari Gobi', 'Bagara Baingan', 'Kadi Pakodi', 'Bhindi Do Pyaza', 'Mix Veg Korma', 'Gutti Vankaya', 'Vankaya Kothmir', 'Aloo Vankaya Kura', 'Aloo Soya Masala', 'Aloo Korma', 'Aloo Tomato Masala', 'Vankaya Karam', 'Capsicum Karam', 'Mulakkada Tomato Curry'],
+        defaults: ['Gutti Vankaya', 'Nizami Handi'] },
+      { key: 'fryOptions', icon: '🍳', title: 'Fry & Vepudu', tab: 'Mains & Rice', extra: 40,
+        items: ['Dondakaya Vepudu', 'Aratikaya Vepudu', 'Aloo Fry', 'Baby Aloo Fry', 'Aloo Boondi Fry', 'Aloo Pachi Mirchi Fry', 'Bhindi Peanut Fry', 'Cabbage Poriyal', 'Beans Carrot Poriyal'],
+        defaults: ['Dondakaya Vepudu', 'Bhindi Peanut Fry'] },
+      { key: 'biryaniPulao', icon: '🍚', title: 'Biryani & Pulao', tab: 'Mains & Rice', extra: 40,
+        items: ['Andhra Veg Pulao', 'Veg Pulao', 'Peas Pulao', 'Jeera Pulao', 'Kabuli Pulao', 'Dum Subz Biryani', 'Tawa Subz Biryani', 'Avadhi Veg Biryani', 'Panasa Pottu Biryani', 'Gobi Mutter ki Tehari'],
+        defaults: ['Dum Subz Biryani', 'Panasa Pottu Biryani'] },
+      { key: 'southIndianRice', icon: '🌿', title: 'South Indian Rice', tab: 'Mains & Rice', extra: 40,
+        items: ['Bisi Bele Bath', 'Bagala Bath', 'Vankaya Bath', 'Pulihora', 'Muddha Pappu Avakaya Annam'],
+        defaults: ['Pulihora', 'Muddha Pappu Avakaya Annam'] },
+      { key: 'breads', icon: '🫓', title: 'Indian Breads', tab: 'Mains & Rice', extra: 30,
+        items: ['Tandoori Roti', 'Butter Roti', 'Rumali Roti', 'Naan', 'Butter Naan', 'Garlic Naan', 'Plain Kulcha', 'Masala Kulcha', 'Onion Kulcha', 'Plain Paratha', 'Lachha Paratha', 'Pudina Paratha'],
+        defaults: ['Butter Naan', 'Rumali Roti', 'Garlic Naan'] },
+      { key: 'liveBreads', icon: '🔥', title: 'Live Breads', tab: 'Mains & Rice', extra: 30,
+        items: ['Live Poori', 'Live Phulka (Outdoor Catering)'],
+        defaults: ['Live Poori', 'Live Phulka (Outdoor Catering)'] },
+      { key: 'dal', icon: '🥣', title: 'Dal & Pappu', tab: 'Mains & Rice', extra: 40,
+        items: ['Punjabi Dal Tadka', 'Khatti Dal', 'Palak Dal', 'Dal Fry', 'Dal Makhani', 'Dal Panchmel', 'Rajma Chole', 'Punjabi Chole Masala', 'Tomato Pappu', 'Palakura Pappu', 'Gongura Pappu', 'Dosakaya Pappu', 'Mango Pappu', 'Palak Mango Dal', 'Tomato Rasam', 'Pepper Rasam', 'Ulava Charu'],
+        defaults: ['Tomato Pappu', 'Dal Makhani'] },
+      { key: 'pachadi', icon: '🌶️', title: 'Telugu Pachadis', tab: 'Mains & Rice', extra: 30,
+        items: ['Tomato Pachadi', 'Gongura Pachadi', 'Dosakaya Mukkala Pachadi', 'Birakaya Pachadi', 'Mamidikaya Pachadi'],
+        defaults: ['Gongura Pachadi', 'Dosakaya Mukkala Pachadi'] },
+
+      { key: 'desserts', icon: '🍮', title: 'Classic Sweets & Desserts', tab: 'Sweets & Paan', extra: 40,
+        items: ['Rasgulla', 'Mini Jamun', 'Kala Jamun', 'Gulab Jamun', 'Mini Malpua', 'Rava Kesari', 'Shahi Tukda', 'Double ka Meetha', 'Qubani ka Meetha', 'Rice Kheer', 'Kaddu ka Kheer', 'Semiya Sabudana Kheer', 'Fruit Custard', 'Fruit Salad', 'Boondi Laddu', 'Gajar ka Halwa', 'Moong Dal Halwa', 'Orange Rasgulla', 'Triffle Pudding'],
+        defaults: ['Double ka Meetha', 'Moong Dal Halwa'] },
+      { key: 'premiumDesserts', icon: '✨', title: 'Premium & Live Halwai', tab: 'Sweets & Paan', extra: 45,
+        itemPrices: { 'Poornam Boorelu': 30, 'Live Bobbatlu': 40, 'Rasmalai': 40, 'Mini Gulab Jamun with Rabdi': 40, 'Apricot Relish (per piece)': 50, 'Tiramisu (per piece)': 50, 'Chocolate Mousse (per piece)': 50, 'Chocolate Brownie (per piece)': 50, 'Live Hot Jilebi with Rabdi': 50, 'Live Paneer Jilebi': 60 },
+        items: ['Poornam Boorelu', 'Live Bobbatlu', 'Rasmalai', 'Mini Gulab Jamun with Rabdi', 'Apricot Relish (per piece)', 'Tiramisu (per piece)', 'Chocolate Mousse (per piece)', 'Chocolate Brownie (per piece)', 'Live Hot Jilebi with Rabdi', 'Live Paneer Jilebi'],
+        defaults: ['Live Bobbatlu', 'Live Hot Jilebi with Rabdi'] },
+      { key: 'exoticDesserts', icon: '🍨', title: 'Exotic Miniature Desserts', tab: 'Sweets & Paan', extra: 100,
+        items: ['Assorted Phirnis (Gulkand, Kesar, Plain)', 'Angoori Rasgulla (Orange, White & Pink)', 'Assorted Rabdis (Lychee, Mango, Sitaphal)'],
+        defaults: ['Assorted Rabdis (Lychee, Mango, Sitaphal)'] },
+      { key: 'iceCream', icon: '🍦', title: 'Ice Cream', tab: 'Sweets & Paan', extra: 40,
+        items: ['Butterscotch', 'Pista', 'Vanilla', 'Chocolate', 'Strawberry', 'Mango', 'Tutti Frutti'],
+        defaults: ['Butterscotch', 'Pista'] }
+    ];
+
+    const LIVE_COUNTERS = [
+      { id: 'chaat-full', name: 'Grand Chaat Counter (Any 4)', price: 200, img: 'https://images.unsplash.com/photo-1601050690597-df0568f70950?auto=format&fit=crop&w=700&q=80', desc: 'Pani Puri, Pav Bhaji, Samosa Ragada, Dahi Balla & Paneer Chilva.' },
+      { id: 'chaat-mini', name: 'Chaat Mini Counter (Any 2)', price: 100, img: 'https://images.unsplash.com/photo-1606491956689-2ea866880c84?auto=format&fit=crop&w=700&q=80', desc: 'Choose 2 crisp street favorites made fresh live.' },
+      { id: 'dosa', name: 'Live Dosa Tawa (Any 4)', price: 90, img: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=700&q=80', desc: 'Masala, Podi, Paneer Dosa, Pesarattu & Uttapam.' },
+      { id: 'chinese', name: 'Live Chinese Wok', price: 60, img: 'https://images.unsplash.com/photo-1585032226651-759b368d7246?auto=format&fit=crop&w=700&q=80', desc: '1 Noodles/Rice + 1 Manchuria or Hot Garlic sauce.' },
+      { id: 'italian', name: 'Exotic Italian Station', price: 150, img: 'https://images.unsplash.com/photo-1551183053-bf91a1d81141?auto=format&fit=crop&w=700&q=80', desc: 'Artisan Pizza, live Pasta & herb Garlic Bread.' },
+      { id: 'fruit', name: 'Exotic Live Fruit Bar', price: 150, img: 'https://images.unsplash.com/photo-1610832958506-aa56368176cf?auto=format&fit=crop&w=700&q=80', desc: '3 Indian seasonal & 3 imported chilled fruits.' },
+      { id: 'mexican', name: 'Mexican Fiesta Counter', price: 150, img: 'https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=700&q=80', desc: 'Crisp Tacos, Nachos & warm Cheese Quesadillas.' },
+      { id: 'bbq', name: 'Live Tandoor & BBQ', price: null, img: 'https://images.unsplash.com/photo-1599487488170-d11ec9c172f0?auto=format&fit=crop&w=700&q=80', desc: 'Charcoal-grilled Paneer, Mushroom, Soya & Broccoli (Custom quote).' }
+    ];
+
+    const OCCASIONS = [
+      {
+        id: 'wedding', title: 'Grand Weddings', shape: 'shape-arch',
+        img: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=80',
+        pax: 500, tier: 'maharaja', service: 'Banana Leaf Sit-Down', satvik: false, breakfast: true, paan: true, water: true,
+        counters: ['chaat-full', 'italian', 'fruit'],
+        alongWithFood: [
+          '🌿 Fresh Banana Leaf Muhurtham Dining + Royal Brass Reception Buffet',
+          '🎩 Senior Event Captain, Live Counter Chefs & Full Uniformed Crew',
+          '💧 200ml Bottled Water, Royal Paan Counter & Full Venue Clearance'
+        ],
+        notes: 'Complete Muhurtham Morning Breakfast + Royal Wedding Feast + 3 Live Counters.'
+      },
+      {
+        id: 'pooja', title: 'Gruhapravesham & Poojas', shape: 'shape-dome',
+        img: 'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=900&q=80',
+        pax: 100, tier: 'classic', service: 'Banana Leaf Sit-Down', satvik: true, breakfast: false, paan: true, water: false,
+        counters: [],
+        alongWithFood: [
+          '🙏 100% Pure Satvik Preparation (Zero Onion & Garlic Kitchen Protocol)',
+          '🌿 Traditional Banana Leaf Sit-Down Setup & Brass Serving Vessels',
+          '👔 Courteous Uniformed Servers, Glass Mineral Water & Home Cleanup'
+        ],
+        notes: 'Sacred temple-style Telugu bhojanam with Pulihora, Gutti Vankaya & Sweet Paan.'
+      },
+      {
+        id: 'engagement', title: 'Engagement & Sangeet', shape: 'shape-soft-leaf',
+        img: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=80',
+        pax: 250, tier: 'luxe', service: 'Royal Brass Buffet', satvik: false, breakfast: false, paan: true, water: true,
+        counters: ['chaat-mini', 'italian'],
+        alongWithFood: [
+          '✨ Illuminated Brass Buffet Counters & Passed 1-Hour Starter Trays',
+          '🎩 Dedicated Floor Captain + Uniformed Hospitality Crew',
+          '🌿 Royal Sweet Paan Station, 200ml Bottled Water & Crockery'
+        ],
+        notes: 'Festive evening banquet featuring Paneer Majestic, Shahi Curries, Live Chaat & Italian Station.'
+      },
+      {
+        id: 'birthday', title: 'Birthdays & Anniversaries', shape: 'shape-arch',
+        img: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=80',
+        pax: 150, tier: 'luxe', service: 'Royal Brass Buffet', satvik: false, breakfast: false, paan: true, water: true,
+        counters: ['chaat-mini', 'chinese'],
+        alongWithFood: [
+          '🍽️ Stylish Buffet Setup with Warm Chafing Dishes & Porcelain Plates',
+          '👔 Uniformed Servers + Passed Welcome Starters for 1 Hour',
+          '💧 Bottled Water, Sweet Paan & Complete Table Clearance'
+        ],
+        notes: 'Crowd-pleasing family feast with Live Chaat, Chinese Wok & Hot Halwai Sweets.'
+      },
+      {
+        id: 'festival', title: 'Festivals & Annadanam', shape: 'shape-dome',
+        img: 'https://images.unsplash.com/photo-1585937421612-70a008356fbe?auto=format&fit=crop&w=900&q=80',
+        pax: 300, tier: 'classic', service: 'Banana Leaf Sit-Down', satvik: true, breakfast: false, paan: false, water: false,
+        counters: [],
+        alongWithFood: [
+          '🙏 Authentic Pure-Veg / Satvik Bulk Preparation with Timely Dispatch',
+          '🌿 Hygienic Serving Counters, Leaf Plates & High-Volume Serving Crew',
+          '💧 Filtered Drinking Water Stations & Systematic Dining Management'
+        ],
+        notes: 'Traditional South Indian festive spread crafted for temples, colonies & family milestones.'
+      },
+      {
+        id: 'corporate', title: 'Corporate & Office Events', shape: 'shape-soft-leaf',
+        img: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=80',
+        pax: 150, tier: 'classic', service: 'Royal Brass Buffet', satvik: false, breakfast: false, paan: false, water: true,
+        counters: ['chinese'],
+        alongWithFood: [
+          '⏱️ Guaranteed On-Time Setup Before Your Session Break',
+          '🍽️ Executive Buffet Setup, Uniformed Stewards & Zero-Spill Service',
+          '💧 200ml Bottled Water & Fast Post-Lunch Clearance'
+        ],
+        notes: 'Crisp, balanced vegetarian menu with Live Chinese Wok for seminars & office celebrations.'
+      }
+    ];
+
+    const FAQS = [
+      { q: 'How does the included vs. extra dish pricing work?', a: 'Every package includes chef-selected defaults within its course limit (for example, 1 Paneer Curry and 1 Veg Curry in Classic). You can swap any dish within that limit at ₹0 extra cost. If you select additional items beyond the limit, the exact per-plate charge is displayed right away.' },
+      { q: 'Are white rice, sambar, curd, and pickles charged separately?', a: 'Never. Steamed White Rice, Traditional Sambar, Rasam, Fresh Curd, Telugu Pickles, Podis, and Papad/Fryums are always included complimentary with every catering meal.' },
+      { q: 'Can we book extra serving staff or captains for our event?', a: 'Yes. Base uniformed serving staff is included with Buffet and Banana Leaf bookings. On the Pre-Order page, you can also add Extra Captains, Extra Uniformed Servers, Dedicated Live Chefs, or Utility Stewards with transparent per-event pricing.' },
+      { q: 'How do booking confirmation and payment work?', a: 'Once you place your pre-order, your booking receives a unique Reference ID in Pending status and opens WhatsApp to our Dilsukhnagar desk. After we verify your event date and venue, it moves to Confirmed, and upon receiving the advance token it updates to Payment Done.' }
+    ];
+
+    const QUALITY_PILLARS = [
+      {
+        id: 'products',
+        num: '01',
+        tag: 'Product Quality',
+        title: 'Fresh Produce & Authentic Spices',
+        line: 'Morning-sourced vegetables, cold-pressed oils, farm-fresh paneer, and freshly ground masalas — never shortcuts.',
+        points: ['Daily morning vegetable & dairy sourcing', 'Pure ghee mithai & authentic Telugu spice blends', 'Zero artificial colours or tasting powders'],
+        img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=1000&q=85',
+        caption: 'Hand-selected spices & fresh daily ingredients'
+      },
+      {
+        id: 'hygiene',
+        num: '02',
+        tag: 'Kitchen Hygiene',
+        title: 'Spotless Pure-Veg & Satvik Care',
+        line: 'Sanitized stainless kitchens, gloved and hairnet prep, purified RO water in all cooking, and separate Satvik vessels.',
+        points: ['Dedicated No-Onion-Garlic cookware for poojas', 'Food-grade steel transport keeping dishes piping hot', 'Strict kitchen sanitization before every batch'],
+        img: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=1000&q=85',
+        caption: 'Sanitized culinary stations & pure-veg protocol'
+      },
+      {
+        id: 'service',
+        num: '03',
+        tag: 'Service Excellence',
+        title: 'Punctual Crew & Gracious Hospitality',
+        line: 'Uniformed servers led by an Event Captain arrive 60 minutes prior — ensuring seamless refills and calm hall cleanup.',
+        points: ['60-minute early venue setup before muhurtham', '1-hour hot passed welcome snacks & VIP table care', 'Complete dining clearance after the last guest'],
+        img: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=1000&q=85',
+        caption: 'Polished brass setups & uniformed catering service'
+      }
+    ];
+
+    const BRANCHES = [
+      {
+        id: 'dilsukhnagar',
+        badge: 'Flagship Kitchen · Head Office',
+        name: 'Dilsukhnagar Branch',
+        tagline: 'Our founding pure-veg kitchen and tasting desk on Sai Baba Temple Road.',
+        shape: 'shape-arch',
+        coverImg: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1000&q=85',
+        address: 'Ratna Nath Residency, 11-2, Sai Baba Temple Rd, P & T Colony, Opp. Apollo Pharmacy, Dilsukhnagar, Hyderabad – 500060',
+        phoneDisplay: '+91 90141 90641',
+        phoneHref: 'tel:+919014190641',
+        hours: '9:00 AM – 10:00 PM Daily',
+        capacity: '25 – 10,000 Guests',
+        mapsUrl: 'https://maps.google.com/?q=Sri+Jagadamba+Caterers+Sai+Baba+Temple+Rd+Dilsukhnagar+Hyderabad',
+        waText: 'Namaste Sri Jagadamba Caterers (Dilsukhnagar Flagship), I would like to book a menu tasting.',
+        managerRole: 'Head Office Branch Manager & Tasting Desk',
+        crewNote: 'Central Executive Chefs, Halwai Sweet Masters & Full Wedding Serving Crew.',
+        coverage: 'Dilsukhnagar, Chaitanyapuri, Malakpet, Koti, Amberpet & Gaddiannaram',
+        kitchenGallery: [
+          { img: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85', caption: 'Sanitized Pure-Veg Prep Kitchen' },
+          { img: 'https://images.unsplash.com/photo-1556911220-bff31c812dba?auto=format&fit=crop&w=900&q=85', caption: 'Clean Culinary Line & Cookware' },
+          { img: 'https://images.unsplash.com/photo-1596040033229-a9821ebd058d?auto=format&fit=crop&w=900&q=85', caption: 'Fresh Spice & Ingredient Grading' }
+        ],
+        receptionGallery: [
+          { img: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=85', caption: 'Grand Wedding Reception Hall' },
+          { img: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=900&q=85', caption: 'Warm Brass Buffet Line' },
+          { img: 'https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=900&q=85', caption: 'Floral Banquet Table Styling' }
+        ]
+      },
+      {
+        id: 'kothapet',
+        badge: 'South-East Kitchen Hub',
+        name: 'Kothapet & LB Nagar Branch',
+        tagline: 'Dedicated dispatch hub for East Hyderabad function halls, poojas, and weddings.',
+        shape: 'shape-soft-leaf',
+        coverImg: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=1000&q=85',
+        address: 'Kothapet – LB Nagar Main Rd, Near Victoria Memorial Metro Station, Hyderabad – 500035',
+        phoneDisplay: '+91 90141 90641',
+        phoneHref: 'tel:+919014190641',
+        hours: '9:00 AM – 9:30 PM Daily',
+        capacity: '25 – 5,000 Guests',
+        mapsUrl: 'https://maps.google.com/?q=Kothapet+LB+Nagar+Hyderabad',
+        waText: 'Namaste Sri Jagadamba Caterers, I need catering near Kothapet / LB Nagar / Uppal.',
+        managerRole: 'Branch Operations Manager · South-East Hub',
+        crewNote: 'Function-hall captains, hot-box dispatch vans & traditional banana-leaf crews.',
+        coverage: 'Kothapet, LB Nagar, Nagole, Uppal, Vanasthalipuram & Saroornagar',
+        kitchenGallery: [
+          { img: 'https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=900&q=85', caption: 'Executive Chefs & Culinary Crew' },
+          { img: 'https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=900&q=85', caption: 'Hygienic Satvik Prep Bay' },
+          { img: 'https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=900&q=85', caption: 'Muhurtham Morning Tiffin Line' }
+        ],
+        receptionGallery: [
+          { img: 'https://images.unsplash.com/photo-1511795409834-ef04bbd61622?auto=format&fit=crop&w=900&q=85', caption: 'Evening Reception & Engagement' },
+          { img: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85', caption: 'Illuminated Outdoor Lawn Setup' },
+          { img: 'https://images.unsplash.com/photo-1530103862676-de8c9debad1d?auto=format&fit=crop&w=900&q=85', caption: 'Family Celebration Dining Hall' }
+        ]
+      },
+      {
+        id: 'west-central',
+        badge: 'Central & West Kitchen Hub',
+        name: 'Secunderabad & Jubilee Hub',
+        tagline: 'Serving luxury receptions, live counters, and corporate galas across Central & West Hyderabad.',
+        shape: 'shape-dome',
+        coverImg: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=1000&q=85',
+        address: 'Paradise – Jubilee Hills Dispatch Corridor, Serving Central & West Hyderabad – 500033',
+        phoneDisplay: '+91 90141 90641',
+        phoneHref: 'tel:+919014190641',
+        hours: '9:00 AM – 9:30 PM Daily',
+        capacity: '50 – 5,000 Guests',
+        mapsUrl: 'https://maps.google.com/?q=Jubilee+Hills+Hyderabad',
+        waText: 'Namaste Sri Jagadamba Caterers, I need catering near Jubilee Hills / Gachibowli / Secunderabad.',
+        managerRole: 'Branch Operations Manager · Central & West Hub',
+        crewNote: 'Reception captains, exotic live-counter chefs & corporate banquet stewards.',
+        coverage: 'Jubilee Hills, Banjara Hills, Madhapur, Gachibowli, Secunderabad & Begumpet',
+        kitchenGallery: [
+          { img: 'https://images.unsplash.com/photo-1581299894007-aaa50297cf16?auto=format&fit=crop&w=900&q=85', caption: 'Chef-Led Live Station Prep' },
+          { img: 'https://images.unsplash.com/photo-1556910103-1c02745aae4d?auto=format&fit=crop&w=900&q=85', caption: 'Spotless Stainless Kitchen Bay' },
+          { img: 'https://images.unsplash.com/photo-1555396273-367ea4eb4db5?auto=format&fit=crop&w=900&q=85', caption: 'Artisan Buffet & Mithai Prep' }
+        ],
+        receptionGallery: [
+          { img: 'https://images.unsplash.com/photo-1464366400600-7168b8af9bc3?auto=format&fit=crop&w=900&q=85', caption: 'Garden & Lawn Reception Lights' },
+          { img: 'https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=85', caption: 'Luxury Ballroom Banquet Hall' },
+          { img: 'https://images.unsplash.com/photo-1555244162-803834f70033?auto=format&fit=crop&w=900&q=85', caption: 'Corporate Gala & Brass Buffet' }
+        ]
+      }
+    ];
+
+    /* =========================================================================
+       4. APPLICATION STATE
+       ========================================================================= */
+    const state = {
+      view: 'home',
+      menuMode: 'packages', // 'packages' | 'occasion'
+      activeTab: MENU_TABS[0].id,
+      openCats: ['welcomeDrink'], // Multi-open or all-closed supported
+      activeQuality: 0,
+      activeBranch: 'dilsukhnagar',
+      branchGalleryTab: 'kitchen', // 'kitchen' | 'reception'
+      activeAddonCat: 'staff',
+      preorderFoodOpen: false,
+      tier: 'classic',
+      pax: 150,
+      service: 'Royal Brass Buffet',
+      satvik: false,
+      breakfast: false,
+      breakfastItems: ['Idli', 'Vada', 'Pongal'],
+      breakfastSweet: 'Pineapple Rava Kesari',
+      paan: false,
+      water: false,
+      selections: {},
+      counters: [],
+      addonsQty: {},
+      activeOcc: 'wedding',
+      occPax: 500,
+      savedOrder: null
+    };
+
+    function getDefaultDishesForTier(tierId) {
+      const t = TIERS[tierId];
+      const map = {};
+      MENU_CATS.forEach(c => {
+        const q = t.quotas[c.key] || 0;
+        const arr = [];
+        if (q > 0) {
+          c.defaults.forEach(d => { if (arr.length < q && c.items.includes(d)) arr.push(d); });
+          c.items.forEach(i => { if (arr.length < q && !arr.includes(i)) arr.push(i); });
+        }
+        map[c.key] = arr;
+      });
+      return map;
+    }
+
+    function loadDefaults(tierId) {
+      state.tier = tierId;
+      state.selections = getDefaultDishesForTier(tierId);
+      state.counters = tierId === 'classic' ? [] : (tierId === 'luxe' ? ['chaat-mini'] : ['chaat-full', 'italian', 'fruit']);
+    }
+
+    function fmt(n) { return '₹' + Number(n).toLocaleString('en-IN'); }
+
+    function toast(msg) {
+      const root = document.getElementById('toast-root');
+      const d = document.createElement('div');
+      d.className = 'pointer-events-auto px-4 py-3 rounded-2xl text-xs font-medium border shadow-lg transition-opacity';
+      d.style.backgroundColor = 'var(--bg-velvet-deep)';
+      d.style.color = 'var(--ink-light)';
+      d.style.borderColor = 'var(--brass)';
+      d.textContent = msg;
+      root.appendChild(d);
+      setTimeout(() => { d.style.opacity = '0'; setTimeout(() => d.remove(), 220); }, 2400);
+    }
+
+    function getBaseStaffCount() {
+      if (state.service === 'Hot-Box Home Delivery') return { captains: 0, servers: 0, label: 'Drop-off Delivery Crew Included' };
+      const servers = Math.max(2, Math.ceil(state.pax / 35));
+      const captains = state.pax >= 150 ? 1 : 0;
+      return { captains, servers, label: `Includes ${captains ? captains + ' Captain + ' : ''}${servers} Uniformed Servers` };
+    }
+
+    function calcOrder() {
+      const t = TIERS[state.tier];
+      let extraDishCost = 0;
+      const included = [];
+      const extras = [];
+      const bySection = [];
+
+      MENU_CATS.forEach(c => {
+        const q = t.quotas[c.key] || 0;
+        const picked = state.selections[c.key] || [];
+        if (picked.length) {
+          const secItems = [];
+          picked.forEach((item, i) => {
+            if (i < q) {
+              included.push({ cat: c.title, icon: c.icon, item });
+              secItems.push({ name: item, isExtra: false, price: 0 });
+            } else {
+              const p = (c.itemPrices && c.itemPrices[item]) ? c.itemPrices[item] : c.extra;
+              extraDishCost += p;
+              extras.push({ cat: c.title, icon: c.icon, item, price: p });
+              secItems.push({ name: item, isExtra: true, price: p });
+            }
+          });
+          bySection.push({ icon: c.icon, title: c.title, items: secItems });
+        }
+      });
+
+      let countersCost = 0, freeLeft = t.freeCounters, hasCustom = false;
+      const counterList = [];
+      state.counters.forEach(id => {
+        const c = LIVE_COUNTERS.find(x => x.id === id);
+        if (!c) return;
+        if (c.price === null) { hasCustom = true; counterList.push({ name: c.name, price: null, free: false }); }
+        else if (freeLeft > 0) { freeLeft--; counterList.push({ name: c.name, price: 0, free: true }); }
+        else { countersCost += c.price; counterList.push({ name: c.name, price: c.price, free: false }); }
+      });
+
+      let addons = 0;
+      if (state.breakfast) addons += 300;
+      if (!t.includedPaan && state.paan) addons += 25;
+      if (!t.includedWater && state.water) addons += 5;
+
+      let eventAddonsTotal = 0;
+      const eventAddonsList = [];
+      const eventAddonsByCat = {};
+      ADDON_CATEGORIES.forEach(cat => { eventAddonsByCat[cat.id] = []; });
+
+      EVENT_ADDONS.forEach(item => {
+        const qty = state.addonsQty[item.id] || 0;
+        if (qty > 0) {
+          const sub = qty * item.rate;
+          eventAddonsTotal += sub;
+          const entry = { ...item, qty, sub };
+          eventAddonsList.push(entry);
+          eventAddonsByCat[item.cat].push(entry);
+        }
+      });
+
+      const perPlate = t.price + extraDishCost + countersCost + addons;
+      const foodTotal = perPlate * state.pax;
+      return {
+        tier: t, included, extras, bySection, extraDishCost,
+        counterList, countersCost, hasCustom, addons,
+        perPlate, foodTotal, eventAddonsList, eventAddonsByCat, eventAddonsTotal,
+        grandTotal: foodTotal + eventAddonsTotal
+      };
+    }
+
+    /* =========================================================================
+       5. NAVIGATION & USER ACTIONS
+       ========================================================================= */
+    function navigate(view) {
+      state.view = view;
+      document.querySelectorAll('.view-section').forEach(s => s.classList.toggle('active', s.id === `view-${view}`));
+      const navHighlight = view === 'branch' ? 'contact' : view;
+      document.querySelectorAll('.nav-link').forEach(l => l.classList.toggle('active', l.dataset.view === navHighlight));
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      renderAll();
+    }
+
+    function openBranchPage(branchId) {
+      state.activeBranch = branchId;
+      state.branchGalleryTab = 'kitchen';
+      navigate('branch');
+    }
+
+    function setBranchGalleryTab(tab) {
+      state.branchGalleryTab = tab;
+      renderBranchDetailView();
+    }
+
+    function selectQualityPillar(idx, userInitiated) {
+      state.activeQuality = idx;
+      renderQualityShowcase();
+      if (userInitiated) startQualityAutoCycle();
+    }
+
+    function startQualityAutoCycle() {
+      clearInterval(window._qualityTimer);
+      if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      window._qualityTimer = setInterval(() => {
+        if (state.view !== 'home') return;
+        state.activeQuality = (state.activeQuality + 1) % QUALITY_PILLARS.length;
+        renderQualityShowcase();
+      }, 6000);
+    }
+
+    function toggleMobileDrawer(open) {
+      document.getElementById('mobile-drawer').classList.toggle('hidden', !open);
+    }
+
+    function openPackagesMode() {
+      state.menuMode = 'packages';
+      navigate('menus');
+    }
+
+    function switchMenuMode(mode) {
+      state.menuMode = mode;
+      if (mode === 'occasion') {
+        const o = OCCASIONS.find(x => x.id === state.activeOcc) || OCCASIONS[0];
+        applyOccasionState(o);
+        toast(`Showing ${o.title} menu — customize any dish freely.`);
+      } else {
+        toast('Switched to Packages — compare Classic, Luxe & Maharaja.');
+      }
+      renderAll();
+    }
+
+    function pickTierAndOpenMenu(tierId) {
+      state.menuMode = 'packages';
+      loadDefaults(tierId);
+      if (state.pax < TIERS[tierId].minPax) state.pax = TIERS[tierId].minPax;
+      navigate('menus');
+      toast(`${TIERS[tierId].name} selected — customize dishes or proceed to Pre-Order.`);
+    }
+
+    function selectTierInStep1(tierId) {
+      state.menuMode = 'packages';
+      loadDefaults(tierId);
+      if (state.pax < TIERS[tierId].minPax) state.pax = TIERS[tierId].minPax;
+      renderAll();
+    }
+
+    function changePax(val) {
+      state.pax = Math.max(25, Math.min(10000, parseInt(val, 10) || 25));
+      renderAll();
+    }
+
+    function selectAddonCat(catId) {
+      state.activeAddonCat = catId;
+      renderEventAddonsPanels();
+    }
+
+    function adjustEventAddon(addonId, delta) {
+      const cur = state.addonsQty[addonId] || 0;
+      state.addonsQty[addonId] = Math.max(0, Math.min(40, cur + delta));
+      renderEventAddonsPanels();
+      renderPreorderView();
+      syncBars();
+    }
+
+    function toggleCourseAccordion(catKey) {
+      const idx = state.openCats.indexOf(catKey);
+      if (idx > -1) state.openCats.splice(idx, 1);
+      else state.openCats.push(catKey);
+      renderStep2Content();
+    }
+
+    function expandAllCourses() {
+      const cats = MENU_CATS.filter(c => c.tab === state.activeTab).map(c => c.key);
+      cats.forEach(k => { if (!state.openCats.includes(k)) state.openCats.push(k); });
+      renderStep2Content();
+    }
+
+    function collapseAllCourses() {
+      const cats = MENU_CATS.filter(c => c.tab === state.activeTab).map(c => c.key);
+      state.openCats = state.openCats.filter(k => !cats.includes(k));
+      renderStep2Content();
+    }
+
+    function togglePreorderFood() {
+      state.preorderFoodOpen = !state.preorderFoodOpen;
+      renderPreorderView();
+    }
+
+    function toggleBreakfast() {
+      if (state.menuMode === 'occasion') {
+        const occ = OCCASIONS.find(x => x.id === state.activeOcc);
+        if (occ && occ.breakfast && state.breakfast) {
+          return toast(`Morning Breakfast is part of the ${occ.title} minimum setup — you can add more items or switch to Packages.`);
+        }
+      }
+      state.breakfast = !state.breakfast;
+      renderAll();
+    }
+
+    function togglePaan() {
+      if (TIERS[state.tier].includedPaan) return toast('Sweet Paan is already included in this menu.');
+      if (state.menuMode === 'occasion') {
+        const occ = OCCASIONS.find(x => x.id === state.activeOcc);
+        if (occ && occ.paan && state.paan) {
+          return toast(`Sweet Paan is included in the ${occ.title} minimum services.`);
+        }
+      }
+      state.paan = !state.paan;
+      renderAll();
+    }
+
+    function toggleWater() {
+      if (TIERS[state.tier].includedWater) return toast('200ml Bottled Water is already included.');
+      if (state.menuMode === 'occasion') {
+        const occ = OCCASIONS.find(x => x.id === state.activeOcc);
+        if (occ && occ.water && state.water) {
+          return toast(`200ml Bottled Water is part of the ${occ.title} minimum services.`);
+        }
+      }
+      state.water = !state.water;
+      renderAll();
+    }
+
+    function toggleSatvik() { state.satvik = !state.satvik; renderPreorderView(); }
+    function setService(s) { state.service = s; renderPreorderView(); }
+    function resetDefaults() {
+      if (state.menuMode === 'occasion') {
+        const o = OCCASIONS.find(x => x.id === state.activeOcc) || OCCASIONS[0];
+        applyOccasionState(o);
+      } else {
+        loadDefaults(state.tier);
+      }
+      renderAll();
+      toast('Recommended dishes restored.');
+    }
+
+    function toggleDish(catKey, name) {
+      const arr = state.selections[catKey] || [];
+      const idx = arr.indexOf(name);
+      const cat = MENU_CATS.find(c => c.key === catKey);
+      const q = TIERS[state.tier].quotas[catKey] || 0;
+
+      if (idx > -1) {
+        // In Occasion Menu mode, preserve minimum count — swap allowed, cannot drop below minimum
+        if (state.menuMode === 'occasion' && q > 0 && arr.length <= q) {
+          toast(`Minimum ${q} ${cat.title} required for this occasion. Select another dish first to swap, or add more!`);
+          return;
+        }
+        arr.splice(idx, 1);
+      } else {
+        arr.push(name);
+        if (arr.length > q) {
+          const p = (cat.itemPrices && cat.itemPrices[name]) ? cat.itemPrices[name] : cat.extra;
+          if (state.menuMode === 'occasion' && q > 0) {
+            toast(`Added "${name}" (+₹${p}/pl) — uncheck another item to swap at ₹0 extra.`);
+          } else {
+            toast(`Added "${name}" (+₹${p}/plate extra).`);
+          }
+        }
+      }
+      state.selections[catKey] = arr;
+      renderStep2Content();
+      syncBars();
+    }
+
+    function toggleCounter(id) {
+      const idx = state.counters.indexOf(id);
+      if (idx > -1) {
+        if (state.menuMode === 'occasion') {
+          const occ = OCCASIONS.find(x => x.id === state.activeOcc);
+          if (occ && state.counters.length <= occ.counters.length) {
+            toast(`Minimum ${occ.counters.length} Live Counter${occ.counters.length > 1 ? 's' : ''} required for ${occ.title}. Add another counter first to swap!`);
+            return;
+          }
+        }
+        state.counters.splice(idx, 1);
+      } else {
+        state.counters.push(id);
+      }
+      renderStep2Content();
+      syncBars();
+    }
+
+    function toggleAccordion(btn) {
+      const item = btn.closest('.acc-item');
+      item.classList.toggle('is-open');
+    }
+
+    function applyOccasionState(o) {
+      loadDefaults(o.tier);
+      state.activeOcc = o.id;
+      state.pax = state.occPax || o.pax;
+      state.service = o.service;
+      state.satvik = o.satvik;
+      state.breakfast = o.breakfast;
+      state.paan = o.paan;
+      state.water = o.water;
+      state.counters = [...o.counters];
+    }
+
+    function applyOccasion(id, goPreorder) {
+      const o = OCCASIONS.find(x => x.id === id);
+      if (!o) return;
+      applyOccasionState(o);
+      if (goPreorder) {
+        state.menuMode = 'occasion';
+        navigate('preorder');
+        toast(`${o.title} menu loaded for ${state.pax} guests.`);
+      } else {
+        state.menuMode = 'occasion';
+        navigate('menus');
+        toast(`${o.title} menu opened — packages hidden so you can adjust dishes directly.`);
+      }
+    }
+
+    /* =========================================================================
+       6. RENDERING
+       ========================================================================= */
+    function renderAll() {
+      renderHomeOccasions();
+      renderQualityShowcase();
+      renderFaqs();
+      renderBranches();
+      renderBranchDetailView();
+      renderMenuView();
+      renderOccasionsView();
+      renderPreorderView();
+      syncBars();
+    }
+
+    function renderQualityShowcase() {
+      const list = document.getElementById('quality-pillars-list');
+      const stage = document.getElementById('quality-visual-stage');
+      if (!list || !stage) return;
+
+      list.innerHTML = QUALITY_PILLARS.map((p, idx) => {
+        const on = state.activeQuality === idx;
+        return `
+          <button type="button" onclick="selectQualityPillar(${idx}, true)" class="quality-pillar ${on ? 'is-active' : ''} w-full p-6 sm:p-7 text-left block">
+            <div class="flex items-start justify-between gap-4">
+              <div class="space-y-1.5">
+                <div class="text-[11px] uppercase tracking-[0.22em] font-semibold" style="color: ${on ? 'var(--brass-glow)' : 'var(--brass-text)'};">
+                  ${p.num} · ${p.tag}
+                </div>
+                <h3 class="font-serif-ed text-2xl sm:text-3xl font-medium leading-snug" style="color: ${on ? 'var(--ink-light)' : 'var(--ink-primary)'};">
+                  ${p.title}
+                </h3>
+              </div>
+              <span class="w-9 h-9 rounded-full border flex items-center justify-center text-xs font-bold shrink-0" style="border-color: ${on ? 'var(--brass-glow)' : 'var(--border-mid)'}; color: ${on ? 'var(--brass-glow)' : 'var(--ink-muted)'};">
+                ${on ? '✦' : '→'}
+              </span>
+            </div>
+            ${on ? `
+              <p class="text-sm leading-relaxed mt-3" style="color: var(--ink-light-soft);">${p.line}</p>
+              <ul class="mt-4 pt-3.5 border-t space-y-1.5 text-xs" style="border-color: var(--border-dark); color: var(--ink-light-soft);">
+                ${p.points.map(pt => `<li>✦ ${pt}</li>`).join('')}
+              </ul>
+            ` : ''}
+            <div class="quality-progress-track"><div class="quality-progress-bar"></div></div>
+          </button>
+        `;
+      }).join('');
+
+      const active = QUALITY_PILLARS[state.activeQuality];
+      stage.innerHTML = `
+        <div class="stage-animate">
+          <div class="shape-arch photo-zoom aspect-[4/4.6] border" style="border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+            <img src="${active.img}" alt="${active.caption}" onerror="fallbackPhoto(this, '${active.title}')" />
+          </div>
+          <div class="mt-4 flex items-center justify-between gap-3 px-2">
+            <span class="text-xs font-medium" style="color: var(--ink-body);">${active.caption}</span>
+            <span class="text-[11px] uppercase tracking-[0.2em] font-semibold tabular-nums" style="color: var(--brass-text);">${active.num} / 03</span>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderBranches() {
+      const list = document.getElementById('contact-branches-list');
+      if (!list) return;
+
+      list.innerHTML = BRANCHES.map((b, idx) => {
+        const flip = idx % 2 === 1;
+        return `
+          <article class="grid lg:grid-cols-12 gap-10 lg:gap-16 items-center">
+            <!-- Alternating Branch Photograph -->
+            <div class="lg:col-span-6 ${flip ? 'lg:order-2' : 'lg:order-1'}">
+              <button type="button" onclick="openBranchPage('${b.id}')" class="block w-full text-left group">
+                <div class="${b.shape} photo-zoom aspect-[4/3.1] border w-full" style="border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+                  <img src="${b.coverImg}" alt="${b.name}" loading="lazy" onerror="fallbackPhoto(this, '${b.name}')" />
+                </div>
+              </button>
+            </div>
+
+            <!-- Spacious Minimal Branch Details -->
+            <div class="lg:col-span-6 ${flip ? 'lg:order-1' : 'lg:order-2'} space-y-6">
+              <div class="space-y-2.5">
+                <p class="text-[11px] uppercase tracking-[0.26em] font-semibold" style="color: var(--brass-text);">0${idx + 1} · ${b.badge}</p>
+                <h2 class="font-serif-ed text-4xl sm:text-5xl font-medium leading-[1.08]" style="color: var(--ink-primary);">${b.name}</h2>
+                <p class="text-sm sm:text-base leading-relaxed" style="color: var(--ink-body);">${b.tagline}</p>
+              </div>
+
+              <div class="space-y-2 text-xs sm:text-sm py-5 border-y" style="border-color: var(--border-soft); color: var(--ink-body);">
+                <p><strong style="color: var(--ink-primary);">Address:</strong> ${b.address}</p>
+                <p><strong style="color: var(--ink-primary);">Hours &amp; Scale:</strong> ${b.hours} · ${b.capacity}</p>
+              </div>
+
+              <div class="flex flex-wrap items-center gap-3">
+                <button type="button" onclick="openBranchPage('${b.id}')" class="btn-primary px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold">
+                  Explore Branch &amp; Gallery →
+                </button>
+                <a href="${b.phoneHref}" class="btn-ghost-dark px-5 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold flex items-center justify-center">
+                  Call
+                </a>
+                <a href="${b.mapsUrl}" target="_blank" rel="noopener noreferrer" class="btn-ghost-dark px-5 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold flex items-center justify-center">
+                  Maps ↗
+                </a>
+              </div>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderBranchDetailView() {
+      const root = document.getElementById('branch-detail-root');
+      if (!root) return;
+      const b = BRANCHES.find(x => x.id === state.activeBranch) || BRANCHES[0];
+      const waHref = `https://wa.me/919014190641?text=${encodeURIComponent(b.waText)}`;
+      const isKitchen = state.branchGalleryTab === 'kitchen';
+      const photos = isKitchen ? b.kitchenGallery : b.receptionGallery;
+
+      root.innerHTML = `
+        <!-- Top Back Link + Quick Branch Switcher -->
+        <div class="flex flex-wrap items-center justify-between gap-4 pb-6 border-b" style="border-color: var(--border-soft);">
+          <button type="button" onclick="navigate('contact')" class="inline-flex items-center gap-2 text-xs uppercase tracking-[0.2em] font-semibold min-h-[44px]" style="color: var(--burgundy);">
+            ← All Branches
+          </button>
+          <div class="flex flex-wrap gap-2">
+            ${BRANCHES.map(item => {
+              const on = item.id === b.id;
+              return `<button type="button" onclick="openBranchPage('${item.id}')" class="px-4 py-2 rounded-full text-xs font-semibold border min-h-[40px]" style="background-color:${on ? 'var(--bg-velvet-deep)' : 'transparent'}; color:${on ? 'var(--ink-light)' : 'var(--ink-body)'}; border-color:${on ? 'var(--brass)' : 'var(--border-soft)'};">${item.name.replace(' Branch', '').replace(' Hub', '')}</button>`;
+            }).join('')}
+          </div>
+        </div>
+
+        <!-- Branch Hero Split -->
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+          <div class="lg:col-span-6 space-y-6">
+            <span class="inline-block px-3.5 py-1 rounded-full text-[11px] uppercase tracking-[0.22em] font-semibold" style="background-color: var(--bg-blush); color: var(--burgundy);">${b.badge}</span>
+            <h1 class="font-serif-ed text-4xl sm:text-6xl font-medium leading-[1.05]" style="color: var(--ink-primary);">${b.name}</h1>
+            <p class="text-base leading-relaxed" style="color: var(--ink-body);">${b.tagline}</p>
+            <div class="flex flex-wrap gap-3 pt-2">
+              <a href="${b.phoneHref}" class="btn-primary px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold flex items-center justify-center tabular-nums">📞 Call ${b.phoneDisplay}</a>
+              <a href="${waHref}" target="_blank" rel="noopener noreferrer" class="btn-ghost-dark px-6 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold flex items-center justify-center">WhatsApp</a>
+              <a href="${b.mapsUrl}" target="_blank" rel="noopener noreferrer" class="btn-ghost-dark px-6 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold flex items-center justify-center">Directions ↗</a>
+            </div>
+          </div>
+
+          <div class="lg:col-span-6">
+            <div class="${b.shape} photo-zoom aspect-[4/3] border" style="border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+              <img src="${b.coverImg}" alt="${b.name}" onerror="fallbackPhoto(this, '${b.name}')" />
+            </div>
+          </div>
+        </div>
+
+        <!-- Clean 3-Column Branch Info Strip (Spacious, Essential Info Only) -->
+        <div class="grid md:grid-cols-3 gap-6 p-7 sm:p-9 rounded-3xl border" style="background-color: var(--bg-warm); border-color: var(--border-soft);">
+          <div class="space-y-1.5">
+            <div class="text-[11px] uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-text);">📍 Location &amp; Hours</div>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-primary);">${b.address}</p>
+            <p class="text-xs font-medium pt-1" style="color: var(--ink-muted);">${b.hours} · ${b.capacity}</p>
+          </div>
+          <div class="space-y-1.5 md:border-l md:pl-6" style="border-color: var(--border-soft);">
+            <div class="text-[11px] uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-text);">👔 Branch Leadership</div>
+            <p class="text-sm font-semibold" style="color: var(--ink-primary);">${b.managerRole}</p>
+            <p class="text-xs leading-relaxed" style="color: var(--ink-body);">${b.crewNote}</p>
+          </div>
+          <div class="space-y-1.5 md:border-l md:pl-6" style="border-color: var(--border-soft);">
+            <div class="text-[11px] uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-text);">🚚 Nearest Dispatch Zones</div>
+            <p class="text-sm leading-relaxed" style="color: var(--ink-body);">${b.coverage}</p>
+            <p class="text-xs pt-1 font-medium" style="color: var(--burgundy);">One Owner · Identical Taste Guarantee</p>
+          </div>
+        </div>
+
+        <!-- Dedicated Kitchen & Reception Galleries -->
+        <div class="space-y-8">
+          <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+            <div>
+              <p class="text-[11px] uppercase tracking-[0.26em] font-semibold mb-1.5" style="color: var(--brass-text);">Inside ${b.name}</p>
+              <h2 class="font-serif-ed text-4xl font-medium" style="color: var(--ink-primary);">Kitchen &amp; Reception Gallery.</h2>
+            </div>
+
+            <div class="inline-flex p-1.5 rounded-full border self-start" style="background-color: var(--bg-warm); border-color: var(--border-mid);">
+              <button type="button" onclick="setBranchGalleryTab('kitchen')" class="px-5 py-2.5 rounded-full text-xs font-semibold min-h-[42px] transition" style="background-color:${isKitchen ? 'var(--bg-velvet-deep)' : 'transparent'}; color:${isKitchen ? 'var(--ink-light)' : 'var(--ink-body)'};">
+                🍳 Kitchen &amp; Craft
+              </button>
+              <button type="button" onclick="setBranchGalleryTab('reception')" class="px-5 py-2.5 rounded-full text-xs font-semibold min-h-[42px] transition" style="background-color:${!isKitchen ? 'var(--bg-velvet-deep)' : 'transparent'}; color:${!isKitchen ? 'var(--ink-light)' : 'var(--ink-body)'};">
+                ✨ Reception &amp; Banquets
+              </button>
+            </div>
+          </div>
+
+          <div class="grid md:grid-cols-3 gap-7">
+            ${photos.map((p, idx) => `
+              <figure class="stage-animate space-y-3">
+                <div class="${idx === 1 ? 'shape-arch' : 'rounded-3xl overflow-hidden'} photo-zoom aspect-[4/3.3] border" style="border-color: var(--border-brass); box-shadow: var(--shadow-card);">
+                  <img src="${p.img}" alt="${p.caption}" loading="lazy" onerror="fallbackPhoto(this, '${p.caption}')" />
+                </div>
+                <figcaption class="text-sm font-medium text-center" style="color: var(--ink-primary);">${p.caption}</figcaption>
+              </figure>
+            `).join('')}
+          </div>
+        </div>
+
+        <!-- Bottom Pre-Order Invitation -->
+        <div class="p-8 sm:p-11 rounded-3xl border flex flex-col md:flex-row md:items-center justify-between gap-6" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light);">
+          <div class="space-y-1.5">
+            <p class="text-[11px] uppercase tracking-[0.24em]" style="color: var(--brass-glow);">Ready to Plan?</p>
+            <h3 class="font-serif-ed text-3xl sm:text-4xl">Host With ${b.name}.</h3>
+          </div>
+          <div class="flex flex-wrap gap-3">
+            <button type="button" onclick="openPackagesMode()" class="btn-brass px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-bold">
+              Explore Packages
+            </button>
+            <button type="button" onclick="navigate('preorder')" class="btn-hero-pill px-7 py-3.5 text-xs uppercase tracking-[0.18em] font-semibold">
+              Go to Pre-Order →
+            </button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderHomeOccasions() {
+      const grid = document.getElementById('home-shaped-occasions');
+      if (!grid) return;
+      grid.innerHTML = OCCASIONS.slice(0, 4).map(o => {
+        const defs = getDefaultDishesForTier(o.tier);
+        const totalItems = Object.values(defs).reduce((a, b) => a + b.length, 0) + COMPLIMENTARY_STAPLES.length;
+        return `
+          <article class="group cursor-pointer text-center space-y-4" onclick="state.activeOcc='${o.id}'; state.occPax=${o.pax}; navigate('occasions');">
+            <div class="${o.shape} photo-zoom aspect-[4/5] border mx-auto" style="border-color: var(--border-brass); box-shadow: var(--shadow-card);">
+              <img src="${o.img}" alt="${o.title}" loading="lazy" onerror="fallbackPhoto(this, '${o.title}')" />
+            </div>
+            <div class="space-y-1">
+              <h3 class="font-serif-ed text-2xl font-medium group-hover:underline" style="color: var(--ink-primary);">${o.title}</h3>
+              <p class="text-xs tabular-nums" style="color: var(--ink-muted);">${totalItems} Dishes &amp; Staples · ~${o.pax} Guests</p>
+              <span class="inline-block text-[11px] uppercase tracking-[0.18em] font-semibold pt-1" style="color: var(--brass-text);">See Occasion Menu →</span>
+            </div>
+          </article>
+        `;
+      }).join('');
+    }
+
+    function renderFaqs() {
+      const markup = FAQS.map((f, idx) => `
+        <div class="acc-item ${idx === 0 ? 'is-open' : ''}">
+          <button type="button" onclick="toggleAccordion(this)" class="w-full py-5 flex items-center justify-between gap-4 text-left min-h-[56px]">
+            <span class="font-serif-ed text-2xl font-medium" style="color: var(--ink-primary);">${f.q}</span>
+            <svg class="acc-chevron shrink-0" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="acc-body">
+            <div class="acc-inner">
+              <p class="pb-5 text-sm leading-relaxed" style="color: var(--ink-body);">${f.a}</p>
+            </div>
+          </div>
+        </div>
+      `).join('');
+
+      const homeFaq = document.getElementById('home-faq-accordion');
+      const contactFaq = document.getElementById('contact-faq-accordion');
+      if (homeFaq) homeFaq.innerHTML = markup;
+      if (contactFaq) contactFaq.innerHTML = markup;
+    }
+
+    function renderMenuView() {
+      const pkgPanel = document.getElementById('packages-mode-panel');
+      const occPanel = document.getElementById('occasion-mode-panel');
+      const btnPkg = document.getElementById('mode-btn-packages');
+      const btnOcc = document.getElementById('mode-btn-occasion');
+      const pageTitle = document.getElementById('menu-page-title');
+      if (!pkgPanel || !occPanel) return;
+
+      const isOcc = state.menuMode === 'occasion';
+      pkgPanel.classList.toggle('hidden', isOcc);
+      occPanel.classList.toggle('hidden', !isOcc);
+
+      const styleModeBtn = (el, active) => {
+        el.style.backgroundColor = active ? 'var(--bg-velvet-deep)' : 'transparent';
+        el.style.color = active ? 'var(--ink-light)' : 'var(--ink-body)';
+      };
+      styleModeBtn(btnPkg, !isOcc);
+      styleModeBtn(btnOcc, isOcc);
+
+      const activeOccObj = OCCASIONS.find(x => x.id === state.activeOcc) || OCCASIONS[0];
+      if (pageTitle) {
+        pageTitle.textContent = isOcc ? `${activeOccObj.title} Menu.` : 'Choose Your Package & Dishes.';
+      }
+
+      // Render Occasion Active Banner (Packages Toggled Off)
+      if (isOcc) {
+        occPanel.innerHTML = `
+          <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div class="space-y-2">
+              <div class="text-[11px] uppercase tracking-[0.24em] font-semibold" style="color: var(--brass-glow);">🎉 Occasion Menu Active · Packages Hidden</div>
+              <h2 class="font-serif-ed text-3xl sm:text-4xl font-medium">${activeOccObj.title} — Recommended Feast</h2>
+              <p class="text-xs sm:text-sm max-w-2xl" style="color: var(--ink-light-soft);">${activeOccObj.notes} All signature dishes below are already selected — tap any dish to swap or add extras.</p>
+            </div>
+            <div class="flex flex-wrap gap-2.5 shrink-0">
+              <button type="button" onclick="navigate('occasions')" class="px-5 py-2.5 rounded-full text-xs font-semibold border min-h-[44px]" style="border-color: var(--border-dark); color: var(--ink-light);">
+                Change Occasion
+              </button>
+              <button type="button" onclick="switchMenuMode('packages')" class="btn-brass px-5 py-2.5 text-xs font-bold uppercase tracking-wider">
+                Show Package Menu
+              </button>
+            </div>
+          </div>
+          <div class="pt-4 border-t flex flex-wrap gap-3 text-xs" style="border-color: var(--border-dark); color: var(--ink-light-soft);">
+            ${activeOccObj.alongWithFood.map(x => `<span class="px-3.5 py-1.5 rounded-full border" style="border-color: var(--border-dark);">${x}</span>`).join('')}
+          </div>
+        `;
+      }
+
+      // Render Complimentary Staples Banner
+      const staplesEl = document.getElementById('complimentary-staples-list');
+      if (staplesEl) {
+        staplesEl.innerHTML = COMPLIMENTARY_STAPLES.map(s => `
+          <span class="px-3 py-1.5 rounded-full border font-medium" style="background-color: var(--bg-card); border-color: var(--border-soft); color: var(--ink-primary);">
+            ${s.icon} ${s.name}
+          </span>
+        `).join('');
+      }
+
+      // Render Included Services List (Dynamic for Active Package or Occasion)
+      const servicesEl = document.getElementById('included-services-list');
+      const servicesBadge = document.getElementById('included-services-badge');
+      if (servicesEl) {
+        const list = isOcc ? activeOccObj.alongWithFood : TIERS[state.tier].alongWithFood;
+        if (servicesBadge) servicesBadge.textContent = isOcc ? 'Min. Occasion Services' : `${TIERS[state.tier].name}`;
+        servicesEl.innerHTML = list.map(item => `<li>${item.startsWith('•') || /^[\u{1F300}-\u{1FAFF}]/u.test(item) ? item : '• ' + item}</li>`).join('');
+      }
+
+      // Render Package Tier Cards (Packages Mode Only — Distinct Warm vs Velvet Contrast)
+      const cards = document.getElementById('step1-tier-cards');
+      if (cards && !isOcc) {
+        cards.innerHTML = Object.values(TIERS).map(t => {
+          const on = state.tier === t.id;
+          return `
+            <button type="button" onclick="selectTierInStep1('${t.id}')" class="p-6 sm:p-7 rounded-3xl border-2 text-left transition flex flex-col justify-between" style="
+              background-color: ${on ? 'var(--bg-velvet-deep)' : 'var(--bg-warm)'};
+              color: ${on ? 'var(--ink-light)' : 'var(--ink-primary)'};
+              border-color: ${on ? 'var(--brass)' : 'var(--border-soft)'};
+              box-shadow: ${on ? 'var(--shadow-float)' : 'none'};
+            ">
+              <div>
+                <div class="flex items-center justify-between text-[11px] uppercase tracking-widest mb-2" style="color: ${on ? 'var(--brass-glow)' : 'var(--brass-text)'};">
+                  <span>Min ${t.minPax} Guests</span>
+                  <span class="px-2.5 py-0.5 rounded-full font-bold" style="background-color: ${on ? 'var(--brass-glow)' : 'var(--bg-card)'}; color: ${on ? 'var(--bg-velvet-deep)' : 'var(--ink-muted)'};">${on ? '✓ Selected' : 'Select'}</span>
+                </div>
+                <div class="font-serif-ed text-3xl font-medium">${t.name}</div>
+                <div class="flex items-baseline gap-2 mt-2.5 tabular-nums">
+                  <span class="font-serif-ed text-4xl font-semibold" style="color: ${on ? 'var(--brass-glow)' : 'var(--burgundy)'};">${fmt(t.price)}</span>
+                  ${t.strike ? `<span class="text-xs line-through opacity-60">${fmt(t.strike)}</span>` : ''}
+                  <span class="text-xs opacity-75">/ plate</span>
+                </div>
+                <p class="text-xs mt-2.5 leading-relaxed" style="color: ${on ? 'var(--ink-light-soft)' : 'var(--ink-body)'};">${t.note}</p>
+                <div class="mt-4 pt-3.5 border-t space-y-1.5 text-[11px]" style="border-color: ${on ? 'var(--border-dark)' : 'var(--border-soft)'}; color: ${on ? 'var(--ink-light-soft)' : 'var(--ink-body)'};">
+                  <div class="uppercase tracking-widest font-semibold text-[10px]" style="color: ${on ? 'var(--brass-glow)' : 'var(--brass-text)'};">Along With Food:</div>
+                  ${t.alongWithFood.map(inc => `<div>• ${inc}</div>`).join('')}
+                </div>
+              </div>
+            </button>
+          `;
+        }).join('');
+      }
+
+      const paxIn = document.getElementById('step1-pax-input');
+      if (paxIn) paxIn.value = state.pax;
+
+      const t = TIERS[state.tier];
+      const setOpt = (id, active, txt) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        el.textContent = txt;
+        el.style.backgroundColor = active ? 'var(--bg-blush)' : 'var(--bg-card)';
+        el.style.color = active ? 'var(--burgundy)' : 'var(--ink-primary)';
+        el.style.borderColor = active ? 'var(--burgundy)' : 'var(--border-mid)';
+      };
+      setOpt('opt-breakfast', state.breakfast, state.breakfast ? '✓ ☀️ Morning Breakfast (+₹300)' : '+ ☀️ Morning Breakfast (+₹300)');
+      setOpt('opt-paan', t.includedPaan || state.paan, t.includedPaan ? '✓ 🌿 Sweet Paan Included' : (state.paan ? '✓ 🌿 Sweet Paan (+₹25)' : '+ 🌿 Sweet Paan (+₹25)'));
+      setOpt('opt-water', t.includedWater || state.water, t.includedWater ? '✓ 💧 200ml Water Included' : (state.water ? '✓ 💧 200ml Water (+₹5)' : '+ 💧 200ml Water (+₹5)'));
+
+      // Menu Course Tabs — Wrapped Cleanly So All 5 Categories Stay Visible
+      const tabs = document.getElementById('step2-tabs');
+      if (tabs) {
+        tabs.innerHTML = MENU_TABS.map(tab => {
+          const on = state.activeTab === tab.id;
+          return `
+            <button type="button" onclick="state.activeTab='${tab.id}'; renderMenuView();" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border-2 min-h-[44px] transition flex items-center gap-2" style="
+              background-color: ${on ? 'var(--bg-blush)' : 'var(--bg-card)'};
+              color: ${on ? 'var(--burgundy)' : 'var(--ink-body)'};
+              border-color: ${on ? 'var(--burgundy)' : 'var(--border-soft)'};
+            "><span>${tab.icon}</span><span>${tab.id}</span></button>
+          `;
+        }).join('');
+      }
+
+      const ruleNote = document.getElementById('menu-rule-note');
+      if (ruleNote) {
+        ruleNote.textContent = isOcc
+          ? 'Occasion minimum count protected · Swap dishes freely or add more.'
+          : 'Open multiple sections or close all · Extras price live per plate.';
+      }
+
+      renderStep2Breakfast();
+      renderStep2Content();
+      renderEventAddonsPanels();
+    }
+
+    function renderEventAddonsPanels() {
+      const calc = calcOrder();
+      const totalSelected = calc.eventAddonsList.reduce((s, x) => s + x.qty, 0);
+      const pill = document.getElementById('menu-addons-total-pill');
+      if (pill) {
+        pill.textContent = totalSelected > 0
+          ? `${totalSelected} Add-On${totalSelected > 1 ? 's' : ''} · +${fmt(calc.eventAddonsTotal)}`
+          : 'No Add-Ons Selected';
+      }
+
+      const buildTabsHtml = () => ADDON_CATEGORIES.map(cat => {
+        const on = state.activeAddonCat === cat.id;
+        const count = (calc.eventAddonsByCat[cat.id] || []).reduce((s, x) => s + x.qty, 0);
+        return `
+          <button type="button" onclick="selectAddonCat('${cat.id}')" class="px-4 py-2.5 rounded-full text-xs sm:text-sm font-semibold border-2 min-h-[44px] transition flex items-center gap-2" style="
+            background-color: ${on ? 'var(--bg-velvet-deep)' : 'var(--bg-canvas)'};
+            color: ${on ? 'var(--ink-light)' : 'var(--ink-primary)'};
+            border-color: ${on ? 'var(--brass)' : 'var(--border-soft)'};
+          ">
+            <span>${cat.icon}</span>
+            <span>${cat.label}</span>
+            ${count > 0 ? `<span class="px-2 py-0.5 rounded-full text-[11px] font-bold tabular-nums" style="background-color: ${on ? 'var(--brass-glow)' : 'var(--bg-blush)'}; color: ${on ? 'var(--bg-velvet-deep)' : 'var(--burgundy)'};">${count}</span>` : ''}
+          </button>
+        `;
+      }).join('');
+
+      const activeItems = EVENT_ADDONS.filter(x => x.cat === state.activeAddonCat);
+      const buildItemsHtml = () => activeItems.map(item => {
+        const qty = state.addonsQty[item.id] || 0;
+        return `
+          <div class="p-4 sm:p-5 rounded-2xl border flex items-center justify-between gap-4 transition" style="background-color: ${qty > 0 ? 'var(--bg-blush)' : 'var(--bg-canvas)'}; border-color: ${qty > 0 ? 'var(--burgundy)' : 'var(--border-soft)'};">
+            <div class="min-w-0 space-y-1">
+              <div class="text-sm sm:text-base font-semibold flex flex-wrap items-center gap-2" style="color: var(--ink-primary);">
+                <span>${item.icon} ${item.name}</span>
+                <span class="text-xs font-bold px-2.5 py-0.5 rounded-full tabular-nums" style="background-color: var(--bg-brass-soft); color: var(--brass-text);">${fmt(item.rate)} ${item.unit}</span>
+              </div>
+              <div class="text-xs sm:text-sm" style="color: var(--ink-muted);">${item.desc}</div>
+            </div>
+            <div class="flex items-center gap-2.5 shrink-0 tabular-nums">
+              <button type="button" onclick="adjustEventAddon('${item.id}', -1)" class="w-10 h-10 rounded-full border text-lg font-semibold flex items-center justify-center" style="background-color: var(--bg-card); border-color: var(--border-mid);">−</button>
+              <span class="w-7 text-center text-base font-bold" style="color: var(--ink-primary);">${qty}</span>
+              <button type="button" onclick="adjustEventAddon('${item.id}', 1)" class="w-10 h-10 rounded-full border text-lg font-semibold flex items-center justify-center" style="background-color: var(--bg-velvet-deep); color: var(--ink-light); border-color: var(--brass);">+</button>
+            </div>
+          </div>
+        `;
+      }).join('');
+
+      const menuTabs = document.getElementById('menu-addons-tabs');
+      const menuGrid = document.getElementById('menu-addons-grid');
+      const preTabs = document.getElementById('preorder-addons-tabs');
+      const preList = document.getElementById('extra-staff-controls');
+
+      const tabsMarkup = buildTabsHtml();
+      const itemsMarkup = buildItemsHtml();
+
+      if (menuTabs) menuTabs.innerHTML = tabsMarkup;
+      if (menuGrid) menuGrid.innerHTML = itemsMarkup;
+      if (preTabs) preTabs.innerHTML = tabsMarkup;
+      if (preList) preList.innerHTML = itemsMarkup;
+    }
+
+    function toggleBreakfastItem(item) {
+      const idx = state.breakfastItems.indexOf(item);
+      if (idx > -1) {
+        if (state.breakfastItems.length > 1) state.breakfastItems.splice(idx, 1);
+      } else {
+        if (state.breakfastItems.length >= 3) state.breakfastItems.shift();
+        state.breakfastItems.push(item);
+      }
+      renderStep2Breakfast();
+      renderPreorderView();
+    }
+
+    function setBreakfastSweet(sweet) {
+      state.breakfastSweet = sweet;
+      renderStep2Breakfast();
+      renderPreorderView();
+    }
+
+    function renderStep2Breakfast() {
+      const box = document.getElementById('step2-breakfast-box');
+      if (!box) return;
+      if (!state.breakfast) {
+        box.classList.add('hidden');
+        return;
+      }
+      box.classList.remove('hidden');
+      const items = ['Idli', 'Vada', 'Pongal', 'Upma', 'Tomato Bath', 'Poha'];
+      const sweets = ['Pineapple Rava Kesari', 'Semiya Kheer', 'Rice Kheer'];
+      box.innerHTML = `
+        <div class="space-y-4">
+          <div class="flex flex-wrap items-center justify-between gap-2">
+            <div>
+              <div class="text-xs uppercase tracking-[0.2em] font-semibold" style="color: var(--brass-text);">☀️ Morning Breakfast Add-On (+₹300 / plate)</div>
+              <p class="text-xs mt-1" style="color: var(--ink-body);">Pick any 3 tiffin items + 1 sweet. Served with Sambar, 2 Chutneys, Tea &amp; Coffee.</p>
+            </div>
+            <span class="text-xs font-semibold px-3 py-1 rounded-full tabular-nums" style="background-color: var(--bg-blush); color: var(--burgundy);">${state.breakfastItems.length} of 3 Selected</span>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            ${items.map(it => {
+              const on = state.breakfastItems.includes(it);
+              return `<button type="button" onclick="toggleBreakfastItem('${it}')" class="px-4 py-2 rounded-full text-xs font-semibold border min-h-[40px]" style="background-color:${on ? 'var(--bg-velvet-deep)' : 'var(--bg-card)'}; color:${on ? 'var(--ink-light)' : 'var(--ink-primary)'}; border-color:${on ? 'var(--brass)' : 'var(--border-soft)'};">${on ? '✓ ' : ''}${it}</button>`;
+            }).join('')}
+          </div>
+          <div class="flex flex-wrap items-center gap-2 pt-2 border-t" style="border-color: var(--border-soft);">
+            <span class="text-xs font-semibold mr-1" style="color: var(--ink-body);">Sweet (Choose 1):</span>
+            ${sweets.map(sw => {
+              const on = state.breakfastSweet === sw;
+              return `<button type="button" onclick="setBreakfastSweet('${sw}')" class="px-4 py-2 rounded-full text-xs font-semibold border min-h-[40px]" style="background-color:${on ? 'var(--bg-velvet-deep)' : 'var(--bg-card)'}; color:${on ? 'var(--ink-light)' : 'var(--ink-primary)'}; border-color:${on ? 'var(--brass)' : 'var(--border-soft)'};">${on ? '✓ ' : ''}${sw}</button>`;
+            }).join('')}
+          </div>
+        </div>
+      `;
+    }
+
+    function renderStep2Content() {
+      const root = document.getElementById('step2-content');
+      if (!root) return;
+      const t = TIERS[state.tier];
+
+      // Merged Live Counters Tab
+      if (state.activeTab === 'Live Counters') {
+        const freeNote = t.freeCounters > 0
+          ? `Your selection includes ${t.freeCounters} complimentary Live Counter${t.freeCounters > 1 ? 's' : ''}. Additional counters add their per-plate rate.`
+          : `Enhance your celebration with freshly cooked live food stations prepared right before your guests.`;
+
+        root.innerHTML = `
+          <div class="p-5 rounded-2xl border text-xs leading-relaxed" style="background-color: var(--bg-warm); border-color: var(--border-brass); color: var(--ink-body);">
+            <strong style="color: var(--burgundy);">🎪 Live Counters:</strong> ${freeNote}
+          </div>
+          <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-5">
+            ${LIVE_COUNTERS.map(c => {
+              const on = state.counters.includes(c.id);
+              const priceLabel = c.price === null ? 'Custom Quote' : `+₹${c.price} / plate`;
+              return `
+                <article class="rounded-3xl border overflow-hidden flex flex-col justify-between transition" style="background-color: ${on ? 'var(--bg-blush)' : 'var(--bg-card)'}; border-color: ${on ? 'var(--brass)' : 'var(--border-soft)'}; box-shadow: var(--shadow-card);">
+                  <div>
+                    <div class="photo-zoom aspect-[4/3] w-full">
+                      <img src="${c.img}" alt="${c.name}" loading="lazy" onerror="fallbackPhoto(this, '${c.name}')" />
+                    </div>
+                    <div class="p-5 space-y-1.5">
+                      <div class="text-[11px] uppercase tracking-wider font-semibold tabular-nums" style="color: var(--brass-text);">${priceLabel}</div>
+                      <h3 class="font-serif-ed text-2xl font-medium leading-snug" style="color: var(--ink-primary);">${c.name}</h3>
+                      <p class="text-xs leading-relaxed" style="color: var(--ink-body);">${c.desc}</p>
+                    </div>
+                  </div>
+                  <div class="px-5 pb-5">
+                    <button type="button" onclick="toggleCounter('${c.id}')" class="w-full py-2.5 rounded-full text-xs font-semibold border min-h-[44px]" style="
+                      background-color: ${on ? 'var(--bg-velvet-deep)' : 'var(--bg-canvas)'};
+                      color: ${on ? 'var(--ink-light)' : 'var(--ink-primary)'};
+                      border-color: ${on ? 'var(--brass)' : 'var(--border-mid)'};
+                    ">${on ? '✓ Added to Menu' : '+ Add Counter'}</button>
+                  </div>
+                </article>
+              `;
+            }).join('')}
+          </div>
+        `;
+        return;
+      }
+
+      // Clean Course Accordions — Multi-Open or All-Closed Freely Supported
+      const cats = MENU_CATS.filter(c => c.tab === state.activeTab);
+      const isOcc = state.menuMode === 'occasion';
+
+      root.innerHTML = cats.map(c => {
+        const q = t.quotas[c.key] || 0;
+        const sel = state.selections[c.key] || [];
+        const ext = Math.max(0, sel.length - q);
+        const isOpen = state.openCats.includes(c.key);
+        const ruleHint = q === 0
+          ? `Optional · +₹${c.extra}/plate each`
+          : (isOcc ? `Min ${q} included (swap or add more) · Extra +₹${c.extra}/plate` : `Pick ${q} free · Extra +₹${c.extra}/plate`);
+        const badge = q === 0
+          ? (sel.length ? `+${sel.length} Extra` : `Optional`)
+          : (ext > 0 ? `${q}/${q} Included · +${ext} Extra` : `${sel.length} / ${q} Included`);
+
+        const selPills = sel.length
+          ? sel.map((item, i) => {
+              const isE = i >= q;
+              return `<span class="inline-block px-2.5 py-0.5 rounded-full text-xs font-medium" style="background-color:${isE ? 'var(--bg-brass-soft)' : 'var(--bg-blush)'}; color:${isE ? 'var(--brass-text)' : 'var(--burgundy)'};">${item}</span>`;
+            }).join('')
+          : `<span class="text-xs italic" style="color: var(--ink-muted);">No items selected</span>`;
+
+        return `
+          <div class="acc-item ${isOpen ? 'is-open' : ''} rounded-2xl border overflow-hidden transition" style="background-color: var(--bg-canvas); border-color: ${isOpen ? 'var(--border-brass)' : 'var(--border-soft)'};">
+            <button type="button" onclick="toggleCourseAccordion('${c.key}')" class="w-full px-6 py-5 flex flex-wrap items-center justify-between gap-4 text-left min-h-[68px]" style="background-color: ${isOpen ? 'var(--bg-warm)' : 'var(--bg-canvas)'};">
+              <div class="space-y-2">
+                <div class="flex flex-wrap items-baseline gap-2.5">
+                  <h3 class="font-serif-ed text-2xl sm:text-3xl font-medium flex items-center gap-2" style="color: var(--ink-primary);">
+                    <span class="text-xl">${c.icon}</span><span>${c.title}</span>
+                  </h3>
+                  <span class="text-xs font-medium" style="color: var(--ink-muted);">${ruleHint}</span>
+                </div>
+                <div class="flex flex-wrap gap-1.5">${selPills}</div>
+              </div>
+              <div class="flex items-center gap-3">
+                <span class="px-3.5 py-1.5 rounded-full text-xs font-semibold tabular-nums" style="background-color: ${ext > 0 || (q === 0 && sel.length) ? 'var(--bg-brass-soft)' : 'var(--bg-blush)'}; color: ${ext > 0 ? 'var(--brass-text)' : 'var(--burgundy)'};">
+                  ${badge}
+                </span>
+                <svg class="acc-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 9l6 6 6-6"/></svg>
+              </div>
+            </button>
+
+            <div class="acc-body">
+              <div class="acc-inner">
+                <div class="p-6 grid sm:grid-cols-2 lg:grid-cols-3 gap-3 border-t" style="background-color: var(--bg-card); border-color: var(--border-soft);">
+                  ${c.items.map(item => {
+                    const idx = sel.indexOf(item);
+                    const on = idx > -1;
+                    const isExt = on && idx >= q;
+                    const p = (c.itemPrices && c.itemPrices[item]) ? c.itemPrices[item] : c.extra;
+                    const esc = item.replace(/'/g, "\\'");
+                    const cls = on ? (isExt ? 'is-ext' : 'is-inc') : '';
+                    return `
+                      <button type="button" onclick="toggleDish('${c.key}', '${esc}')" class="dish-pill ${cls} px-4 py-3 flex items-center justify-between gap-2 text-left">
+                        <span class="text-sm ${on ? 'font-semibold' : ''}" style="color: var(--ink-primary);">${on ? '✓ ' : ''}${item}</span>
+                        <span class="text-xs font-semibold tabular-nums shrink-0" style="color: ${isExt ? 'var(--brass-text)' : (on ? 'var(--burgundy)' : 'var(--ink-muted)')};">
+                          ${on ? (isExt ? `+₹${p} Extra` : 'Included') : (q === 0 || sel.length >= q ? `+₹${p}` : 'Free')}
+                        </span>
+                      </button>
+                    `;
+                  }).join('')}
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join('');
+    }
+
+    function renderOccasionsView() {
+      const pills = document.getElementById('occ-pills');
+      const stage = document.getElementById('occ-stage');
+      if (!pills || !stage) return;
+
+      pills.innerHTML = OCCASIONS.map(o => {
+        const on = state.activeOcc === o.id;
+        return `<button type="button" onclick="state.activeOcc='${o.id}'; state.occPax=${o.pax}; renderOccasionsView();" class="px-5 py-2.5 rounded-full text-xs font-semibold shrink-0 border min-h-[44px]" style="background-color:${on ? 'var(--bg-velvet-deep)' : 'transparent'}; color:${on ? 'var(--ink-light)' : 'var(--ink-body)'}; border-color:${on ? 'var(--brass)' : 'var(--border-soft)'};">${o.title}</button>`;
+      }).join('');
+
+      const o = OCCASIONS.find(x => x.id === state.activeOcc) || OCCASIONS[0];
+      const t = TIERS[o.tier];
+      const pax = state.occPax || o.pax;
+      const defs = getDefaultDishesForTier(o.tier);
+      const countersNames = o.counters.map(id => (LIVE_COUNTERS.find(c => c.id === id) || {}).name).filter(Boolean);
+      const plate = t.price + (o.breakfast ? 300 : 0) + (!t.includedPaan && o.paan ? 25 : 0) + (!t.includedWater && o.water ? 5 : 0);
+
+      const sectionRows = MENU_CATS.filter(c => (defs[c.key] || []).length > 0).map(c => `
+        <div class="flex items-start gap-2.5 py-2 border-b text-xs" style="border-color: var(--border-soft);">
+          <span class="text-base leading-none">${c.icon}</span>
+          <div>
+            <span class="font-semibold" style="color: var(--ink-primary);">${c.title}:</span>
+            <span style="color: var(--ink-body);"> ${defs[c.key].join(', ')}</span>
+          </div>
+        </div>
+      `).join('');
+
+      stage.innerHTML = `
+        <div class="grid lg:grid-cols-12 gap-10 items-start">
+          <!-- Left Visual + Along With Food Hospitality Box -->
+          <div class="lg:col-span-5 space-y-6">
+            <div class="${o.shape} photo-zoom w-full max-w-md mx-auto aspect-[4/4.6] border" style="border-color: var(--border-brass); box-shadow: var(--shadow-float);">
+              <img src="${o.img}" alt="${o.title}" onerror="fallbackPhoto(this, '${o.title}')" />
+            </div>
+
+            <div class="p-6 rounded-3xl border space-y-3" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light);">
+              <div class="text-[11px] uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-glow);">✨ Included Along With Food</div>
+              <ul class="space-y-2 text-xs leading-relaxed" style="color: var(--ink-light-soft);">
+                ${o.alongWithFood.map(item => `<li>${item}</li>`).join('')}
+              </ul>
+            </div>
+          </div>
+
+          <!-- Right: Full Included Menu List + Guest Count + Instant Actions -->
+          <div class="lg:col-span-7 p-7 sm:p-9 rounded-3xl border space-y-6" style="background-color: var(--bg-warm); border-color: var(--border-brass);">
+            <div>
+              <span class="text-[11px] uppercase tracking-[0.24em] font-semibold" style="color: var(--brass-text);">${o.service}${o.satvik ? ' · 100% Satvik' : ' · Pure Veg'}</span>
+              <h2 class="font-serif-ed text-4xl sm:text-5xl font-medium mt-1.5" style="color: var(--ink-primary);">${o.title}</h2>
+              <p class="text-sm mt-2" style="color: var(--ink-body);">${o.notes}</p>
+            </div>
+
+            <!-- Complete Default Food List Included for This Occasion -->
+            <div class="p-5 rounded-2xl border space-y-1 max-h-72 overflow-y-auto" style="background-color: var(--bg-card); border-color: var(--border-soft);">
+              <div class="text-[11px] uppercase tracking-[0.2em] font-semibold pb-2 border-b" style="color: var(--burgundy); border-color: var(--border-soft);">
+                🍽️ All Default Dishes Included
+              </div>
+              ${sectionRows}
+              ${o.breakfast ? `<div class="flex items-start gap-2.5 py-2 border-b text-xs" style="border-color: var(--border-soft);"><span>☀️</span><div><strong style="color: var(--ink-primary);">Morning Breakfast:</strong> <span style="color: var(--ink-body);">Idli, Vada, Pongal, Rava Kesari, Sambar, 2 Chutneys, Tea &amp; Coffee</span></div></div>` : ''}
+              ${countersNames.length ? `<div class="flex items-start gap-2.5 py-2 border-b text-xs" style="border-color: var(--border-soft);"><span>🎪</span><div><strong style="color: var(--ink-primary);">Live Counters:</strong> <span style="color: var(--ink-body);">${countersNames.join(', ')}</span></div></div>` : ''}
+              <div class="flex items-start gap-2.5 pt-2 text-xs">
+                <span>🍚</span>
+                <div>
+                  <strong style="color: var(--burgundy);">Always Included Complimentary:</strong>
+                  <span style="color: var(--ink-body);"> ${COMPLIMENTARY_STAPLES.map(s => s.name).join(', ')}</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="space-y-2.5">
+              <label for="occ-pax-in" class="block text-xs uppercase tracking-widest font-semibold" style="color: var(--brass-text);">👥 Enter Guests</label>
+              <div class="flex flex-wrap items-center gap-2.5">
+                <input id="occ-pax-in" type="number" min="25" max="10000" step="25" value="${pax}" oninput="state.occPax=Math.max(25,parseInt(this.value,10)||25); renderOccasionsView();" class="w-32 px-4 py-3 rounded-full text-center text-lg font-semibold border tabular-nums outline-none" style="background-color: var(--bg-card); border-color: var(--border-mid);" />
+                ${[100, 250, 500, 1000].map(p => `<button type="button" onclick="state.occPax=${p}; renderOccasionsView();" class="px-4 py-2 rounded-full text-xs border min-h-[42px]" style="background-color: var(--bg-card); border-color: var(--border-soft);">${p}</button>`).join('')}
+              </div>
+            </div>
+
+            <div class="py-4 border-y flex flex-wrap items-baseline justify-between gap-3 tabular-nums" style="border-color: var(--border-soft);">
+              <div>
+                <div class="text-xs" style="color: var(--ink-muted);">Per Plate Rate</div>
+                <div class="font-serif-ed text-3xl font-semibold" style="color: var(--ink-primary);">${fmt(plate)}</div>
+              </div>
+              <div class="text-right">
+                <div class="text-xs" style="color: var(--ink-muted);">Estimated Total (${pax} Guests)</div>
+                <div class="font-serif-ed text-4xl font-semibold" style="color: var(--burgundy);">${fmt(plate * pax)}</div>
+              </div>
+            </div>
+
+            <div class="flex flex-col sm:flex-row gap-3">
+              <button type="button" onclick="applyOccasion('${o.id}', false)" class="btn-primary flex-1 py-3.5 text-xs uppercase tracking-[0.16em] font-bold">
+                View &amp; Customize Occasion Menu →
+              </button>
+              <button type="button" onclick="applyOccasion('${o.id}', true)" class="btn-ghost-dark flex-1 py-3.5 text-xs uppercase tracking-[0.16em] font-semibold">
+                Pre-Order Directly
+              </button>
+            </div>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderPreorderView() {
+      const calc = calcOrder();
+      const baseCrew = getBaseStaffCount();
+
+      // Style service buttons
+      const mapSrv = [
+        ['srv-buffet', 'Royal Brass Buffet'],
+        ['srv-leaf', 'Banana Leaf Sit-Down'],
+        ['srv-hotbox', 'Hot-Box Home Delivery']
+      ];
+      mapSrv.forEach(([id, val]) => {
+        const el = document.getElementById(id);
+        if (!el) return;
+        const on = state.service === val;
+        el.style.backgroundColor = on ? 'var(--bg-velvet-deep)' : 'var(--bg-canvas)';
+        el.style.color = on ? 'var(--ink-light)' : 'var(--ink-primary)';
+        el.style.borderColor = on ? 'var(--brass)' : 'var(--border-mid)';
+      });
+      const sat = document.getElementById('srv-satvik');
+      if (sat) {
+        sat.textContent = `🌿 Satvik (No Onion & Garlic): ${state.satvik ? 'ON ✓' : 'OFF'}`;
+        sat.style.backgroundColor = state.satvik ? 'var(--bg-velvet-deep)' : 'var(--bg-canvas)';
+        sat.style.color = state.satvik ? 'var(--ink-light)' : 'var(--ink-primary)';
+        sat.style.borderColor = state.satvik ? 'var(--brass)' : 'var(--border-mid)';
+      }
+
+      // Render Base Staff Badge & Categorized Add-Ons (Staff, Tent, Stands, Extra Plates)
+      const baseBadge = document.getElementById('base-staff-badge');
+      if (baseBadge) baseBadge.textContent = baseCrew.label;
+      renderEventAddonsPanels();
+
+      // Render Spacious, High-Legibility Event Billing & Section-Wise Food Ledger (With Open/Close Food Toggle)
+      const sum = document.getElementById('preorder-summary');
+      const activeOccObj = OCCASIONS.find(x => x.id === state.activeOcc) || OCCASIONS[0];
+      const headingLabel = state.menuMode === 'occasion' ? `${activeOccObj.title} Menu` : calc.tier.name;
+      const includedServices = state.menuMode === 'occasion' ? activeOccObj.alongWithFood : calc.tier.alongWithFood;
+      const totalDishes = calc.included.length + calc.extras.length;
+
+      if (sum) {
+        sum.innerHTML = `
+          <div class="flex items-start justify-between gap-4 pb-5 border-b" style="border-color: var(--border-soft);">
+            <div>
+              <div class="text-xs uppercase tracking-[0.22em] font-semibold" style="color: var(--brass-text);">📋 Event Billing &amp; Menu Ledger</div>
+              <h3 class="font-serif-ed text-3xl sm:text-4xl font-semibold mt-1" style="color: var(--ink-primary);">${headingLabel}</h3>
+              <p class="text-sm mt-1 tabular-nums font-medium" style="color: var(--ink-body);">${state.pax} Guests · ${state.service}${state.satvik ? ' · 100% Satvik' : ' · Pure Veg'}</p>
+            </div>
+            <button type="button" onclick="navigate('menus')" class="px-4 py-2 rounded-full border text-xs font-semibold shrink-0 min-h-[40px]" style="border-color: var(--border-mid); color: var(--burgundy);">Edit Menu</button>
+          </div>
+
+          <!-- COLLAPSIBLE (OPEN / CLOSE) FOOD MENU SECTION -->
+          <div class="acc-item ${state.preorderFoodOpen ? 'is-open' : ''} rounded-2xl border overflow-hidden" style="background-color: var(--bg-canvas); border-color: var(--border-mid);">
+            <button type="button" onclick="togglePreorderFood()" class="w-full p-5 flex items-center justify-between gap-3 text-left min-h-[64px]" style="background-color: var(--bg-warm);">
+              <div class="space-y-1">
+                <div class="text-sm sm:text-base font-bold flex flex-wrap items-center gap-2" style="color: var(--burgundy);">
+                  <span>🍽️ Selected Food Menu (${totalDishes} Dishes + 7 Free Staples)</span>
+                </div>
+                <div class="text-xs sm:text-sm tabular-nums" style="color: var(--ink-body);">
+                  ${calc.bySection.length} Courses · ${calc.extras.length ? `${calc.extras.length} Extra Dishes (+${fmt(calc.extraDishCost)}/pl)` : 'All Within Included Limit'}${state.breakfast ? ' · +Morning Breakfast' : ''}
+                </div>
+              </div>
+              <span class="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-full text-xs font-semibold shrink-0 border" style="background-color: var(--bg-card); border-color: var(--border-brass); color: var(--burgundy);">
+                <span>${state.preorderFoodOpen ? 'Close' : 'Open'}</span>
+                <svg class="acc-chevron" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9l6 6 6-6"/></svg>
+              </span>
+            </button>
+
+            <div class="acc-body">
+              <div class="acc-inner">
+                <div class="divide-y border-t" style="border-color: var(--border-soft);">
+                  ${calc.bySection.map(sec => `
+                    <div class="p-4 sm:px-5 space-y-2">
+                      <div class="text-sm sm:text-base font-semibold flex items-center gap-2" style="color: var(--ink-primary);">
+                        <span>${sec.icon}</span><span>${sec.title}</span>
+                      </div>
+                      <div class="flex flex-wrap gap-2">
+                        ${sec.items.map(i => i.isExtra
+                          ? `<span class="px-3 py-1 rounded-full text-xs sm:text-sm font-semibold border tabular-nums" style="background-color: var(--bg-brass-soft); border-color: var(--brass); color: var(--brass-text);">${i.name} · +₹${i.price}</span>`
+                          : `<span class="px-3 py-1 rounded-full text-xs sm:text-sm font-medium border" style="background-color: var(--bg-card); border-color: var(--border-soft); color: var(--ink-body);">${i.name}</span>`
+                        ).join('')}
+                      </div>
+                    </div>
+                  `).join('')}
+                  ${state.breakfast ? `
+                    <div class="p-4 sm:px-5 space-y-1.5" style="background-color: var(--bg-warm);">
+                      <div class="text-sm sm:text-base font-semibold" style="color: var(--ink-primary);">☀️ Morning Breakfast (+₹300 / plate)</div>
+                      <div class="text-sm leading-relaxed" style="color: var(--ink-body);">${state.breakfastItems.join(', ')}, ${state.breakfastSweet}, Sambar, 2 Chutneys, Tea &amp; Coffee</div>
+                    </div>
+                  ` : ''}
+                  <div class="p-4 sm:px-5 space-y-2" style="background-color: var(--bg-blush);">
+                    <div class="text-sm font-semibold" style="color: var(--burgundy);">🍚 Always Included Free With Every Plate</div>
+                    <div class="flex flex-wrap gap-1.5">
+                      ${COMPLIMENTARY_STAPLES.map(s => `<span class="px-3 py-1 rounded-full text-xs font-medium border" style="background-color: var(--bg-card); border-color: var(--border-soft); color: var(--ink-primary);">${s.icon} ${s.name}</span>`).join('')}
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Included Services, Live Counters & Categorized Event Add-Ons -->
+          <div class="p-5 rounded-2xl border space-y-3.5 text-sm tabular-nums" style="background-color: var(--bg-warm); border-color: var(--border-soft);">
+            <div class="space-y-1.5">
+              <div class="flex flex-wrap items-center justify-between gap-2">
+                <span class="font-semibold" style="color: var(--ink-primary);">✨ Included Hospitality &amp; Crew</span>
+                <span class="font-semibold" style="color: var(--burgundy);">${baseCrew.label}</span>
+              </div>
+              <ul class="space-y-1 text-xs sm:text-sm" style="color: var(--ink-body);">
+                ${includedServices.map(sv => `<li>• ${sv.replace(/^•\s*/, '')}</li>`).join('')}
+              </ul>
+            </div>
+
+            ${calc.counterList.length ? `
+              <div class="pt-3 border-t space-y-1.5" style="border-color: var(--border-soft);">
+                <div class="font-semibold" style="color: var(--ink-primary);">🎪 Live Food Counters (${calc.counterList.length})</div>
+                ${calc.counterList.map(c => `
+                  <div class="flex justify-between gap-3 text-sm">
+                    <span style="color: var(--ink-body);">• ${c.name}</span>
+                    <span class="font-semibold" style="color: ${c.free ? 'var(--burgundy)' : 'var(--brass-text)'};">${c.free ? 'Included' : (c.price === null ? 'Custom Quote' : `+₹${c.price}/pl`)}</span>
+                  </div>
+                `).join('')}
+              </div>
+            ` : ''}
+
+            <div class="pt-3 border-t space-y-2.5" style="border-color: var(--border-soft);">
+              <div class="flex items-center justify-between gap-2">
+                <span class="font-semibold" style="color: var(--ink-primary);">⛺ Extra Staff, Tent, Stands &amp; Plates</span>
+                ${calc.eventAddonsList.length === 0 ? `<button type="button" onclick="document.getElementById('staff-card').scrollIntoView({behavior:'smooth',block:'center'})" class="text-xs underline font-semibold" style="color: var(--burgundy);">+ Select Add-Ons</button>` : ''}
+              </div>
+              ${calc.eventAddonsList.length
+                ? ADDON_CATEGORIES.filter(cat => (calc.eventAddonsByCat[cat.id] || []).length > 0).map(cat => `
+                    <div class="space-y-1">
+                      <div class="text-xs uppercase tracking-wider font-bold" style="color: var(--brass-text);">${cat.icon} ${cat.label}</div>
+                      ${calc.eventAddonsByCat[cat.id].map(s => `
+                        <div class="flex justify-between gap-3 text-sm">
+                          <span style="color: var(--ink-body);">${s.qty} × ${s.name}</span>
+                          <span class="font-bold" style="color: var(--ink-primary);">${fmt(s.sub)}</span>
+                        </div>
+                      `).join('')}
+                    </div>
+                  `).join('')
+                : `<p class="text-xs sm:text-sm" style="color: var(--ink-muted);">None added — pick Staff, Tent, Stands or Plates on the left if needed.</p>`
+              }
+            </div>
+          </div>
+
+          <!-- Clear Itemized Billing Summary -->
+          <div class="p-6 rounded-2xl border space-y-3 text-sm sm:text-base tabular-nums" style="background-color: var(--bg-velvet-deep); border-color: var(--brass); color: var(--ink-light);">
+            <div class="flex justify-between gap-3">
+              <span style="color: var(--ink-light-soft);">Base Menu (${fmt(calc.tier.price)} × ${state.pax})</span>
+              <span class="font-semibold">${fmt(calc.tier.price * state.pax)}</span>
+            </div>
+            ${calc.extraDishCost > 0 ? `
+              <div class="flex justify-between gap-3">
+                <span style="color: var(--ink-light-soft);">Extra Dishes (+${fmt(calc.extraDishCost)}/pl × ${state.pax})</span>
+                <span class="font-semibold" style="color: var(--brass-glow);">+${fmt(calc.extraDishCost * state.pax)}</span>
+              </div>
+            ` : ''}
+            ${calc.countersCost > 0 ? `
+              <div class="flex justify-between gap-3">
+                <span style="color: var(--ink-light-soft);">Live Counters (+${fmt(calc.countersCost)}/pl × ${state.pax})</span>
+                <span class="font-semibold" style="color: var(--brass-glow);">+${fmt(calc.countersCost * state.pax)}</span>
+              </div>
+            ` : ''}
+            ${calc.addons > 0 ? `
+              <div class="flex justify-between gap-3">
+                <span style="color: var(--ink-light-soft);">Breakfast / Paan / Water (+${fmt(calc.addons)}/pl × ${state.pax})</span>
+                <span class="font-semibold" style="color: var(--brass-glow);">+${fmt(calc.addons * state.pax)}</span>
+              </div>
+            ` : ''}
+            ${calc.eventAddonsTotal > 0 ? `
+              <div class="flex justify-between gap-3">
+                <span style="color: var(--ink-light-soft);">Event Add-Ons (Staff, Tent, Stands, Plates)</span>
+                <span class="font-semibold" style="color: var(--brass-glow);">+${fmt(calc.eventAddonsTotal)}</span>
+              </div>
+            ` : ''}
+            <div class="pt-4 mt-2 border-t flex flex-wrap items-baseline justify-between gap-2" style="border-color: var(--border-dark);">
+              <div>
+                <div class="text-xs uppercase tracking-[0.2em] font-semibold" style="color: var(--brass-glow);">Grand Estimated Total</div>
+                <div class="text-xs mt-0.5" style="color: var(--ink-light-soft);">${fmt(calc.perPlate)} / plate · ${state.pax} guests</div>
+              </div>
+              <span class="font-serif-ed text-4xl sm:text-5xl font-semibold" style="color: var(--brass-glow);">${fmt(calc.grandTotal)}</span>
+            </div>
+          </div>
+        `;
+      }
+
+      // Render Saved Booking Tracker if Active
+      const statusBox = document.getElementById('booking-status-view');
+      const formGrid = document.getElementById('preorder-form-grid');
+      const newBtn = document.getElementById('new-order-btn');
+      if (statusBox && formGrid && newBtn) {
+        if (state.savedOrder) {
+          statusBox.classList.remove('hidden');
+          formGrid.classList.add('hidden');
+          newBtn.classList.remove('hidden');
+          renderStatusTracker();
+        } else {
+          statusBox.classList.add('hidden');
+          formGrid.classList.remove('hidden');
+          newBtn.classList.add('hidden');
+        }
+      }
+    }
+
+    function renderStatusTracker() {
+      const o = state.savedOrder;
+      if (!o || !document.getElementById('st-ref')) return;
+      const stages = [
+        { key: 'pending', num: '01', label: '⏳ Pending', desc: 'Pre-order received. Our Dilsukhnagar kitchen is verifying your date & venue slot.' },
+        { key: 'confirmed', num: '02', label: '✅ Confirmed', desc: 'Date reserved, menu finalized & your catering crew is assigned.' },
+        { key: 'paid', num: '03', label: '💳 Payment Done', desc: 'Booking advance confirmed. Kitchen preparation & timely venue dispatch scheduled.' }
+      ];
+      const activeIdx = stages.findIndex(s => s.key === o.status);
+
+      document.getElementById('st-ref').textContent = o.ref;
+      document.getElementById('st-meta').textContent = `${o.name} · ${o.date} (${o.session}) · ${o.locality} · ${o.pax} Guests`;
+      document.getElementById('st-badge').textContent = stages[activeIdx].label;
+      document.getElementById('st-ticket').textContent = o.ticket;
+      document.getElementById('st-wa-link').href = `https://wa.me/919014190641?text=${encodeURIComponent(o.ticket)}`;
+
+      document.getElementById('st-milestones').innerHTML = stages.map((st, idx) => {
+        const done = idx <= activeIdx;
+        return `
+          <div class="p-5 rounded-2xl border transition" style="
+            background-color: ${done ? 'color-mix(in srgb, var(--brass) 16%, var(--bg-velvet-deep))' : 'color-mix(in srgb, var(--bg-velvet-deep) 80%, transparent)'};
+            border-color: ${done ? 'var(--brass-glow)' : 'var(--border-dark)'};
+            opacity: ${done ? '1' : '0.58'};
+          ">
+            <div class="flex items-center justify-between mb-2">
+              <span class="text-[11px] uppercase tracking-widest font-bold tabular-nums" style="color: var(--brass-glow);">Stage ${st.num}</span>
+              <span class="text-xs font-bold">${done ? '✓' : '○'}</span>
+            </div>
+            <div class="font-serif-ed text-2xl">${st.label}</div>
+            <p class="text-xs mt-1.5 leading-relaxed" style="color: var(--ink-light-soft);">${st.desc}</p>
+          </div>
+        `;
+      }).join('');
+
+      ['pending', 'confirmed', 'paid'].forEach(k => {
+        const b = document.getElementById(`demo-st-${k}`);
+        if (!b) return;
+        const on = o.status === k;
+        b.style.backgroundColor = on ? 'var(--brass-glow)' : 'transparent';
+        b.style.color = on ? 'var(--bg-velvet-deep)' : 'var(--ink-light)';
+        b.style.borderColor = on ? 'var(--brass-glow)' : 'var(--border-dark)';
+      });
+    }
+
+    function setOrderStatus(status) {
+      if (!state.savedOrder) return;
+      state.savedOrder.status = status;
+      try { localStorage.setItem('sjc_last_order', JSON.stringify(state.savedOrder)); } catch (e) {}
+      renderStatusTracker();
+      const map = { pending: 'Pending', confirmed: 'Confirmed', paid: 'Payment Done' };
+      toast(`Booking status: ${map[status]}`);
+    }
+
+    function clearSavedBooking() {
+      state.savedOrder = null;
+      try { localStorage.removeItem('sjc_last_order'); } catch (e) {}
+      renderPreorderView();
+    }
+
+    function submitPreOrder(e) {
+      e.preventDefault();
+      const name = document.getElementById('f-name').value.trim();
+      const phone = document.getElementById('f-phone').value.trim();
+      const date = document.getElementById('f-date').value;
+      const session = document.getElementById('f-session').value;
+      const locality = document.getElementById('f-locality').value;
+      const pin = document.getElementById('f-pin').value.trim();
+      const address = document.getElementById('f-address').value.trim();
+      const err = document.getElementById('f-error');
+
+      if (!name || phone.replace(/\D/g, '').length < 10 || !date || !address) {
+        err.textContent = 'Please complete your name, 10-digit mobile number, event date, and venue/delivery address.';
+        err.classList.remove('hidden');
+        return;
+      }
+      err.classList.add('hidden');
+
+      const calc = calcOrder();
+      const baseCrew = getBaseStaffCount();
+      const activeOccObj = OCCASIONS.find(x => x.id === state.activeOcc) || OCCASIONS[0];
+      const menuLabel = state.menuMode === 'occasion' ? `${activeOccObj.title} Menu` : calc.tier.name;
+      const ref = `SJC-2026-${Math.floor(1000 + Math.random() * 9000)}`;
+
+      const ticket = [
+        `SRI JAGADAMBA CATERERS · BOOKING SLIP (${ref})`,
+        `Status: PENDING`,
+        `----------------------------------------`,
+        `Host: ${name} (${phone})`,
+        `Event: ${date} · ${session}`,
+        `Venue / Delivery: ${address}, ${locality}${pin ? ' - ' + pin : ''}, Hyderabad`,
+        `Menu: ${menuLabel} · ${state.pax} Guests · ${state.service}`,
+        `Dietary: ${state.satvik ? '100% Satvik (No Onion & Garlic)' : 'Pure Vegetarian'}`,
+        `Included Service Crew: ${baseCrew.label}`,
+        state.breakfast ? `Morning Breakfast (+Rs.300/pl): ${state.breakfastItems.join(', ')} + ${state.breakfastSweet}` : null,
+        `----------------------------------------`,
+        `SECTION-WISE FOOD MENU:`,
+        ...calc.bySection.map(sec => `${sec.icon} ${sec.title}: ${sec.items.map(i => i.isExtra ? `${i.name} (+Rs.${i.price})` : i.name).join(', ')}`),
+        `🍚 Complimentary Staples: ${COMPLIMENTARY_STAPLES.map(s => s.name).join(', ')}`,
+        calc.counterList.length ? `\n🎪 LIVE COUNTERS:\n` + calc.counterList.map(c => `• ${c.name} (${c.free ? 'Included' : (c.price === null ? 'Custom Quote' : '+Rs.' + c.price + '/pl')})`).join('\n') : null,
+        calc.eventAddonsList.length ? `\n✨ EVENT ADD-ONS (STAFF / TENT / STANDS / PLATES):\n` + calc.eventAddonsList.map(s => `• ${s.qty} x ${s.name} (${fmt(s.sub)})`).join('\n') : null,
+        `----------------------------------------`,
+        `Food & Counters: ${fmt(calc.perPlate)}/plate x ${state.pax} = ${fmt(calc.foodTotal)}`,
+        calc.eventAddonsTotal > 0 ? `Event Add-Ons: ${fmt(calc.eventAddonsTotal)}` : null,
+        `GRAND ESTIMATED TOTAL: ${fmt(calc.grandTotal)}`
+      ].filter(Boolean).join('\n');
+
+      state.savedOrder = { ref, name, date, session, locality, pax: state.pax, status: 'pending', ticket };
+      try { localStorage.setItem('sjc_last_order', JSON.stringify(state.savedOrder)); } catch (e) {}
+      renderPreorderView();
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+      toast(`Booking ${ref} submitted — Status: Pending.`);
+    }
+
+    function copyTicket() {
+      if (!state.savedOrder) return;
+      const ta = document.createElement('textarea');
+      ta.value = state.savedOrder.ticket;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try { document.execCommand('copy'); toast('Order slip copied!'); }
+      catch (e) { if (navigator.clipboard) navigator.clipboard.writeText(state.savedOrder.ticket).then(() => toast('Order slip copied!')); }
+      document.body.removeChild(ta);
+    }
+
+    function syncBars() {
+      const calc = calcOrder();
+      const set = (id, txt) => { const e = document.getElementById(id); if (e) e.textContent = txt; };
+      set('nav-plate-pill', fmt(calc.perPlate));
+      set('mob-plate-pill', fmt(calc.perPlate));
+      set('bar-plate', fmt(calc.perPlate));
+      set('bar-pax', state.pax);
+      set('bar-total', fmt(calc.grandTotal));
+      const addonsCount = calc.eventAddonsList.reduce((s, x) => s + x.qty, 0);
+      const badgeText = addonsCount > 0
+        ? `${calc.extras.length} Extra · ${addonsCount} Add-On${addonsCount > 1 ? 's' : ''}`
+        : `${calc.extras.length} Extra${calc.extras.length === 1 ? '' : 's'}`;
+      set('bar-extra-badge', badgeText);
+      const extraSum = document.getElementById('menu-extra-summary');
+      if (extraSum) {
+        extraSum.textContent = calc.extraDishCost > 0 ? `(${calc.extras.length} extra · +${fmt(calc.extraDishCost)}/pl)` : '(0 extras added)';
+      }
+    }
+
+    /* =========================================================================
+       7. BOOTSTRAP
+       ========================================================================= */
+    window.addEventListener('load', () => {
+      const d = new Date();
+      d.setDate(d.getDate() + 14);
+      const fd = document.getElementById('f-date');
+      if (fd) fd.value = d.toISOString().split('T')[0];
+
+      try {
+        const raw = localStorage.getItem('sjc_last_order');
+        if (raw) state.savedOrder = JSON.parse(raw);
+      } catch (e) {}
+
+      loadDefaults('classic');
+      renderAll();
+      initMetricsCounter();
+      startQualityAutoCycle();
+      runCurtain();
+    });
+  </script>
+</body>
+</html>
